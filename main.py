@@ -14,15 +14,26 @@ from sklearn.naive_bayes import MultinomialNB
 from sklearn.pipeline import Pipeline
 
 __default_csv_path = "./dataset/spam.csv"
+__default_parquet_path = "./dataset/spam.parquet"
 
 
-def load_data(csv_path: str | None = None) -> pd.DataFrame:
+def load_data_csv(csv_path: str | None = None) -> pd.DataFrame:
     path = csv_path or __default_csv_path
     if not os.path.exists(path):
         path = __default_csv_path
     df: pd.DataFrame = pd.read_csv(path, encoding="latin-1")
     if not {"label", "text"}.issubset(df.columns):
         raise ValueError("CSV must have 'label' and 'text' columns")
+    return df
+
+
+def load_data_parquet(parquet_path: str | None = None) -> pd.DataFrame:
+    path = parquet_path or __default_parquet_path
+    if not os.path.exists(path):
+        path = __default_parquet_path
+    df: pd.DataFrame = pd.read_parquet(path)
+    if not {"label", "text"}.issubset(df.columns):
+        raise ValueError("Parquet data must have 'label' and 'text' columns")
     return df
 
 
@@ -50,25 +61,44 @@ def main():
         raise FileExistsError(__default_csv_path)
 
     parser = argparse.ArgumentParser(
-        description="Training and evaluate a spam detector"
+        description="Training and evaluate a spam detector",
+        add_help=True,
     )
     parser.add_argument(
         "--csv",
+        metavar="CSV_PATH",
         type=str,
         default=None,
         help="Path to CSV with 'label', 'text', columns",
     )
-    parser.add_argument("--test-size", type=float, default=0.11)
+    parser.add_argument(
+        "--parquet",
+        metavar="PARQUET_PATH",
+        type=str,
+        default=None,
+        help="Path to Parquet file with 'label', 'text', columns",
+    )
+    parser.add_argument(
+        "--test-size",
+        metavar="TEST_SIZE",
+        type=float,
+        default=0.25,
+        help="How many data to remain unseen out of the database (0.25 default means 25%% of data is not used for training but tested against to find accuracy)",
+    )
     parser.add_argument(
         "--save-model",
+        metavar="SAVE_MODEL_PATH",
         type=str,
         default="models.pkl",
         help="Path to save trained model (default models.pkl)",
     )
     args = parser.parse_args()
-    df = load_data(args.csv)
+
+    df1 = load_data_csv(args.csv)
+    df2 = load_data_parquet(args.parquet)
+    df = pd.concat([df1, df2], ignore_index=True)
     print(
-        f"Loaded {len(df)} messages ({(df.label == 'spam').sum()} spam, {(df.label == 'ham').sum()} ham)"
+        f"Loaded {len(df)} messages ({(df['label'] == 'spam').sum()} spam, {(df['label'] == 'not_spam').sum()} not_spam)"
     )
 
     x_train, x_test, y_train, y_test = train_test_split(
@@ -88,8 +118,8 @@ def main():
     print(f"Accuracy: {accuracy_score(y_test, y_pred):.3f}")
     print("\nClassification report:")
     print(classification_report(y_test, y_pred))
-    print("Confusion matrix (rows=true, cols=predicted), labels=['ham', 'spam']:")
-    print(confusion_matrix(y_test, y_pred, labels=["ham", "spam"]))
+    print("Confusion matrix (rows=true, cols=predicted), labels=['not_spam', 'spam']:")
+    print(confusion_matrix(y_test, y_pred, labels=["not_spam", "spam"]))
 
     if args.save_model:
         joblib.dump(pipeline, args.save_model)
@@ -97,7 +127,7 @@ def main():
 
     print("\n Test predictions")
 
-    test_df: pd.DataFrame = pd.read_csv("test_dataset.csv")
+    test_df: pd.DataFrame = pd.read_csv("./test_dataset.csv", encoding="latin-1")
 
     texts = test_df["text"].to_list()
 

@@ -7,5 +7,6 @@ requires-python = ">=3.11"
 dependencies = [
     "joblib>=1.5.3",
     "pandas>=3.0.5",
+    "pyarrow>=25.0.0",
     "scikit-learn>=1.9.0",
 ]

@@ -1,123 +1,123 @@
 label,text
-ham,"Lily, happy birthday! Hope you have a great this weekend."
-ham,"Aiden, can we reschedule our dinner to this evening?"
+not_spam,"Lily, happy birthday! Hope you have a great this weekend."
+not_spam,"Aiden, can we reschedule our dinner to this evening?"
 spam,FREE! Click here to activate your free trial. Text YES to confirm (Ref#2804)
 spam,URGENT! You qualify for a $2500 cash reward. Visit the link below to verify (Ref#9249)
 spam,Reminder! You have won a free tv. Call now to redeem (Ref#5066)
-ham,"Nisha, sorry for the delay, I'll have the groceries ready by in the morning."
-ham,"Great job on the report today, well done."
+not_spam,"Nisha, sorry for the delay, I'll have the groceries ready by in the morning."
+not_spam,"Great job on the report today, well done."
 spam,Act Now! Your account will be suspended unless you verify now. Visit the link below to verify (Ref#8501)
 spam,Act Now! Your account will be suspended unless you verify now. Tap here before it's too late (Ref#9854)
-ham,"Lily, happy birthday! Hope you have a great tomorrow."
-ham,"Sorry for the delay, I'll have the notes ready by at 3pm."
-ham,"Nisha, attached is the the file for last month."
+not_spam,"Lily, happy birthday! Hope you have a great tomorrow."
+not_spam,"Sorry for the delay, I'll have the notes ready by at 3pm."
+not_spam,"Nisha, attached is the the file for last month."
 spam,"Act Now! Get 80% off all medications, no prescription needed. Login now to secure your reward (Ref#3425)"
-ham,"Sam, don't forget to call the plumber on your way home."
-ham,"Maria, sorry for the delay, I'll have the groceries ready by this evening."
-ham,"Nisha, don't forget to call the plumber on your way home."
-ham,I'll call you after the interview to discuss the documents.
+not_spam,"Sam, don't forget to call the plumber on your way home."
+not_spam,"Maria, sorry for the delay, I'll have the groceries ready by this evening."
+not_spam,"Nisha, don't forget to call the plumber on your way home."
+not_spam,I'll call you after the interview to discuss the documents.
 spam,"Final Notice! Your package delivery failed, click to reschedule. Tap here before it's too late (Ref#8055)"
 spam,FREE! Verify your bank details to avoid account closure. Call now to redeem (Ref#1618)
 spam,"Important! You qualify for a $500 cash reward. Limited spots available, act fast (Ref#5377)"
 spam,"URGENT! Your package delivery failed, click to reschedule. Text YES to confirm (Ref#2814)"
-ham,"Just checking in, how's the documents coming along?"
+not_spam,"Just checking in, how's the documents coming along?"
 spam,"Congratulations! Your car warranty is about to expire, renew now. Call now to redeem (Ref#8234)"
 spam,Important! Singles in your area want to chat with you tonight. Don't miss this one-time offer (Ref#8242)
-ham,Can you send me the the file before this weekend?
-ham,Could you pick up notes from the store?
-ham,"Maria, hey, are we still on for the call in the morning?"
+not_spam,Can you send me the the file before this weekend?
+not_spam,Could you pick up notes from the store?
+not_spam,"Maria, hey, are we still on for the call in the morning?"
 spam,Attention! You've been chosen for an exclusive investment opportunity. Don't miss this one-time offer (Ref#9282)
-ham,Can we reschedule our the meeting to at 3pm?
-ham,"Nisha, can you send me the invoice before tomorrow?"
+not_spam,Can we reschedule our the meeting to at 3pm?
+not_spam,"Nisha, can you send me the invoice before tomorrow?"
 spam,FREE! Click here to activate your free trial. Tap here before it's too late (Ref#3430)
 spam,"Important! Get 80% off all medications, no prescription needed. Click here to claim now (Ref#4173)"
 spam,Limited Time! Your loan of $500 has been pre-approved. Text YES to confirm (Ref#2610)
-ham,Could you pick up presentation from the store?
+not_spam,Could you pick up presentation from the store?
 spam,ALERT! Your account will be suspended unless you verify now. Reply STOP to opt out or CLAIM to continue (Ref#8428)
-ham,"Great job on the notes today, well done."
-ham,"Tom, let me know if tonight works for the dinner."
-ham,"Nisha, let me know if next Monday works for the dinner."
-ham,Loved catching up with you at dinner yesterday.
-ham,"See you at practice, don't forget to bring the documents."
-ham,"Maria, attached is the documents for last month."
+not_spam,"Great job on the notes today, well done."
+not_spam,"Tom, let me know if tonight works for the dinner."
+not_spam,"Nisha, let me know if next Monday works for the dinner."
+not_spam,Loved catching up with you at dinner yesterday.
+not_spam,"See you at practice, don't forget to bring the documents."
+not_spam,"Maria, attached is the documents for last month."
 spam,Act Now! Verify your bank details to avoid account closure. Call now to redeem (Ref#2070)
 spam,Important! You've been selected to receive a $10000 prize. Call now to redeem (Ref#6860)
 spam,Limited Time! Claim your free iphone before it expires. Visit the link below to verify (Ref#8829)
-ham,"Sam, could you pick up documents from the store?"
+not_spam,"Sam, could you pick up documents from the store?"
 spam,"Attention! Your account will be suspended unless you verify now. Limited spots available, act fast (Ref#5198)"
-ham,I'll call you after the call to discuss the report.
+not_spam,I'll call you after the call to discuss the report.
 spam,"Important! Your car warranty is about to expire, renew now. Text YES to confirm (Ref#2951)"
-ham,Can we reschedule our practice to tomorrow?
+not_spam,Can we reschedule our practice to tomorrow?
 spam,Act Now! You've been chosen for an exclusive investment opportunity. Don't miss this one-time offer (Ref#4150)
-ham,"Nisha, let's catch up tonight, it's been a while."
+not_spam,"Nisha, let's catch up tonight, it's been a while."
 spam,Final Notice! You've been chosen for an exclusive investment opportunity. Call now to redeem (Ref#2269)
 spam,WINNER! Click here to activate your free trial. Text YES to confirm (Ref#8179)
 spam,"Limited Time! Your car warranty is about to expire, renew now. Limited spots available, act fast (Ref#3604)"
 spam,ALERT! You've been chosen for an exclusive investment opportunity. Tap here before it's too late (Ref#3846)
-ham,"Sam, loved catching up with you at lunch yesterday."
-ham,"Chris, don't forget to drop off the package on your way home."
-ham,"Alex, running a bit late for the project review, be there in 10 minutes."
-ham,"Great job on the documents today, well done."
+not_spam,"Sam, loved catching up with you at lunch yesterday."
+not_spam,"Chris, don't forget to drop off the package on your way home."
+not_spam,"Alex, running a bit late for the project review, be there in 10 minutes."
+not_spam,"Great job on the documents today, well done."
 spam,"Attention! Get 80% off all medications, no prescription needed. Click here to claim now (Ref#7049)"
 spam,"Congratulations! Get 90% off all medications, no prescription needed. Login now to secure your reward (Ref#6779)"
-ham,"Hey, are we still on for the meeting at 3pm?"
+not_spam,"Hey, are we still on for the meeting at 3pm?"
 spam,Congratulations! You've been selected to receive a $500 prize. Don't miss this one-time offer (Ref#8155)
 spam,"Reminder! Earn $5000 a week working from home, no experience needed. Reply STOP to opt out or CLAIM to continue (Ref#9317)"
-ham,"Priya, sorry for the delay, I'll have the notes ready by this evening."
-ham,"Sam, great job on the presentation today, well done."
-ham,"Tom, loved catching up with you at the call yesterday."
+not_spam,"Priya, sorry for the delay, I'll have the notes ready by this evening."
+not_spam,"Sam, great job on the presentation today, well done."
+not_spam,"Tom, loved catching up with you at the call yesterday."
 spam,"Reminder! Your refund of $10000 is ready for processing. Limited spots available, act fast (Ref#6846)"
-ham,Can you send me the groceries before next Monday?
+not_spam,Can you send me the groceries before next Monday?
 spam,"Notice! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#4727)"
 spam,ALERT! Claim your free gift card before it expires. Login now to secure your reward (Ref#3258)
-ham,Can we reschedule our practice to in the morning?
-ham,"Chris, did you get a chance to look at the groceries I sent?"
-ham,"Maria, running a bit late for the call, be there in 10 minutes."
-ham,"Jordan, can we reschedule our the project review to this evening?"
+not_spam,Can we reschedule our practice to in the morning?
+not_spam,"Chris, did you get a chance to look at the groceries I sent?"
+not_spam,"Maria, running a bit late for the call, be there in 10 minutes."
+not_spam,"Jordan, can we reschedule our the project review to this evening?"
 spam,Reminder! You've been chosen for an exclusive investment opportunity. Visit the link below to verify (Ref#2571)
-ham,"Priya, just checking in, how's the milk coming along?"
-ham,I'll call you after the call to discuss the milk.
+not_spam,"Priya, just checking in, how's the milk coming along?"
+not_spam,I'll call you after the call to discuss the milk.
 spam,Attention! Your refund of $900 is ready for processing. Text YES to confirm (Ref#9641)
-ham,Let me know if at 3pm works for the the meeting.
-ham,"Jordan, meeting notes from the interview are attached."
+not_spam,Let me know if at 3pm works for the the meeting.
+not_spam,"Jordan, meeting notes from the interview are attached."
 spam,Limited Time! Click here to activate your free trial. Call now to redeem (Ref#2210)
 spam,"WINNER! Your subscription payment failed, update your card now. Text YES to confirm (Ref#2503)"
-ham,"See you at the meeting, don't forget to bring the invoice."
+not_spam,"See you at the meeting, don't forget to bring the invoice."
 spam,"FREE! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#4452)"
-ham,"Nisha, see you at the interview, don't forget to bring the the file."
-ham,"Just checking in, how's the notes coming along?"
+not_spam,"Nisha, see you at the interview, don't forget to bring the the file."
+not_spam,"Just checking in, how's the notes coming along?"
 spam,"URGENT! You have 12 unread messages waiting, click to view. Click here to claim now (Ref#2218)"
-ham,"Hey, are we still on for the call tonight?"
+not_spam,"Hey, are we still on for the call tonight?"
 spam,ALERT! Your account will be suspended unless you verify now. Text YES to confirm (Ref#4511)
-ham,"Chris, attached is the invoice for last month."
-ham,"Jordan, loved catching up with you at dinner yesterday."
+not_spam,"Chris, attached is the invoice for last month."
+not_spam,"Jordan, loved catching up with you at dinner yesterday."
 spam,FREE! You have won a free gift card. Tap here before it's too late (Ref#7430)
-ham,"Aiden, happy birthday! Hope you have a great this evening."
+not_spam,"Aiden, happy birthday! Hope you have a great this evening."
 spam,"FREE! You've unlocked a mystery gift, claim it today. Login now to secure your reward (Ref#9536)"
-ham,"Priya, can we reschedule our the call to at 3pm?"
-ham,"Sam, loved catching up with you at the call yesterday."
+not_spam,"Priya, can we reschedule our the call to at 3pm?"
+not_spam,"Sam, loved catching up with you at the call yesterday."
 spam,WINNER! Your account will be suspended unless you verify now. Call now to redeem (Ref#3699)
 spam,"Reminder! You've unlocked a mystery gift, claim it today. Click here to claim now (Ref#2815)"
 spam,Limited Time! Singles in your area want to chat with you tonight. Login now to secure your reward (Ref#3890)
 spam,Limited Time! You have won a free cruise vacation. Tap here before it's too late (Ref#6000)
 spam,Notice! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#5300)
 spam,URGENT! Your loan of $1000 has been pre-approved. Call now to redeem (Ref#2556)
-ham,Meeting notes from practice are attached.
+not_spam,Meeting notes from practice are attached.
 spam,Notice! Your account will be suspended unless you verify now. Click here to claim now (Ref#8020)
 spam,Notice! Singles in your area want to chat with you tonight. Click here to claim now (Ref#6885)
 spam,Attention! Your refund of $1000 is ready for processing. Call now to redeem (Ref#1273)
 spam,FREE! Claim your free cruise vacation before it expires. Tap here before it's too late (Ref#2765)
-ham,Can we reschedule our the meeting to tomorrow?
+not_spam,Can we reschedule our the meeting to tomorrow?
 spam,Important! Claim your free laptop before it expires. Login now to secure your reward (Ref#6762)
 spam,Attention! Click here to activate your free trial. Don't miss this one-time offer (Ref#4496)
 spam,Notice! Claim your free iphone before it expires. Tap here before it's too late (Ref#7685)
 spam,"WINNER! Your loan of $5000 has been pre-approved. Limited spots available, act fast (Ref#2531)"
 spam,"Congratulations! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#9086)"
 spam,"URGENT! You have 3 unread messages waiting, click to view. Limited spots available, act fast (Ref#7841)"
-ham,I'll call you after practice to discuss the invoice.
-ham,"Alex, the practice has been moved to in the morning, see you then."
+not_spam,I'll call you after practice to discuss the invoice.
+not_spam,"Alex, the practice has been moved to in the morning, see you then."
 spam,Notice! Your account will be suspended unless you verify now. Text YES to confirm (Ref#9908)
-ham,"Tom, let me know if next Monday works for the the project review."
+not_spam,"Tom, let me know if next Monday works for the the project review."
 spam,"WINNER! Your subscription payment failed, update your card now. Call now to redeem (Ref#3073)"
 spam,Notice! You qualify for a $10000 cash reward. Don't miss this one-time offer (Ref#1546)
 spam,"Limited Time! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#6797)"
@@ -128,438 +128,438 @@ spam,Limited Time! Verify your bank details to avoid account closure. Call now t
 spam,ALERT! You have won a free cruise vacation. Reply STOP to opt out or CLAIM to continue (Ref#7135)
 spam,"Congratulations! Your subscription payment failed, update your card now. Click here to claim now (Ref#9034)"
 spam,URGENT! Verify your bank details to avoid account closure. Click here to claim now (Ref#3933)
-ham,"Sorry for the delay, I'll have the invoice ready by tomorrow."
-ham,"Alex, can we reschedule our the interview to this weekend?"
-ham,"See you at dinner, don't forget to bring the presentation."
-ham,"Chris, happy birthday! Hope you have a great this weekend."
+not_spam,"Sorry for the delay, I'll have the invoice ready by tomorrow."
+not_spam,"Alex, can we reschedule our the interview to this weekend?"
+not_spam,"See you at dinner, don't forget to bring the presentation."
+not_spam,"Chris, happy birthday! Hope you have a great this weekend."
 spam,"Important! Your subscription payment failed, update your card now. Text YES to confirm (Ref#1046)"
-ham,"Tom, sorry for the delay, I'll have the presentation ready by this weekend."
-ham,"Sam, meeting notes from dinner are attached."
+not_spam,"Tom, sorry for the delay, I'll have the presentation ready by this weekend."
+not_spam,"Sam, meeting notes from dinner are attached."
 spam,Attention! Claim your free cruise vacation before it expires. Don't miss this one-time offer (Ref#1199)
-ham,Can we reschedule our the call to tonight?
+not_spam,Can we reschedule our the call to tonight?
 spam,Notice! Claim your free voucher before it expires. Don't miss this one-time offer (Ref#9014)
-ham,"Maria, could you pick up the file from the store?"
+not_spam,"Maria, could you pick up the file from the store?"
 spam,Notice! Click here to activate your free trial. Call now to redeem (Ref#2344)
-ham,"The the meeting has been moved to in the morning, see you then."
-ham,"Jordan, let's catch up tomorrow, it's been a while."
+not_spam,"The the meeting has been moved to in the morning, see you then."
+not_spam,"Jordan, let's catch up tomorrow, it's been a while."
 spam,Reminder! You've been chosen for an exclusive investment opportunity. Click here to claim now (Ref#4010)
 spam,"Reminder! Your car warranty is about to expire, renew now. Click here to claim now (Ref#7580)"
-ham,"Let's catch up tomorrow, it's been a while."
-ham,"Chris, see you at dinner, don't forget to bring the groceries."
+not_spam,"Let's catch up tomorrow, it's been a while."
+not_spam,"Chris, see you at dinner, don't forget to bring the groceries."
 spam,Act Now! Click here to activate your free trial. Call now to redeem (Ref#4586)
-ham,"Sam, attached is the the file for last month."
-ham,"Alex, sorry for the delay, I'll have the milk ready by at 3pm."
+not_spam,"Sam, attached is the the file for last month."
+not_spam,"Alex, sorry for the delay, I'll have the milk ready by at 3pm."
 spam,WINNER! Your account will be suspended unless you verify now. Text YES to confirm (Ref#9218)
 spam,Reminder! You've been selected to receive a $900 prize. Tap here before it's too late (Ref#9156)
-ham,"Alex, meeting notes from dinner are attached."
-ham,"Alex, sorry for the delay, I'll have the documents ready by tonight."
+not_spam,"Alex, meeting notes from dinner are attached."
+not_spam,"Alex, sorry for the delay, I'll have the documents ready by tonight."
 spam,"Reminder! Earn $10000 a week working from home, no experience needed. Call now to redeem (Ref#4641)"
 spam,Reminder! Your account will be suspended unless you verify now. Click here to claim now (Ref#5703)
 spam,Important! Singles in your area want to chat with you tonight. Login now to secure your reward (Ref#3165)
-ham,"See you at practice, don't forget to bring the milk."
-ham,"See you at the project review, don't forget to bring the notes."
+not_spam,"See you at practice, don't forget to bring the milk."
+not_spam,"See you at the project review, don't forget to bring the notes."
 spam,Congratulations! You qualify for a $900 cash reward. Text YES to confirm (Ref#6183)
 spam,Act Now! Your refund of $10000 is ready for processing. Text YES to confirm (Ref#2354)
-ham,Let me know if tonight works for the the project review.
-ham,"Lily, attached is the report for last month."
+not_spam,Let me know if tonight works for the the project review.
+not_spam,"Lily, attached is the report for last month."
 spam,"Reminder! You've unlocked a mystery gift, claim it today. Tap here before it's too late (Ref#7292)"
 spam,ALERT! You have won a free voucher. Login now to secure your reward (Ref#5445)
-ham,"Sam, see you at the meeting, don't forget to bring the presentation."
+not_spam,"Sam, see you at the meeting, don't forget to bring the presentation."
 spam,WINNER! Claim your free voucher before it expires. Text YES to confirm (Ref#3926)
 spam,WINNER! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#2956)
-ham,I'll call you after the meeting to discuss the invoice.
+not_spam,I'll call you after the meeting to discuss the invoice.
 spam,Notice! You've been selected to receive a $500 prize. Don't miss this one-time offer (Ref#3977)
 spam,"Final Notice! Your package delivery failed, click to reschedule. Text YES to confirm (Ref#9640)"
 spam,FREE! Click here to activate your free trial. Text YES to confirm (Ref#6359)
 spam,Congratulations! Your refund of $1000 is ready for processing. Tap here before it's too late (Ref#2674)
 spam,Reminder! Verify your bank details to avoid account closure. Reply STOP to opt out or CLAIM to continue (Ref#2946)
-ham,"Priya, just checking in, how's the invoice coming along?"
+not_spam,"Priya, just checking in, how's the invoice coming along?"
 spam,Attention! You've been chosen for an exclusive investment opportunity. Reply STOP to opt out or CLAIM to continue (Ref#9428)
 spam,ALERT! Singles in your area want to chat with you tonight. Reply STOP to opt out or CLAIM to continue (Ref#2257)
-ham,"Lily, the the meeting has been moved to this weekend, see you then."
-ham,Can we reschedule our dinner to in the morning?
-ham,"Aiden, happy birthday! Hope you have a great in the morning."
-ham,"Lily, just checking in, how's the notes coming along?"
+not_spam,"Lily, the the meeting has been moved to this weekend, see you then."
+not_spam,Can we reschedule our dinner to in the morning?
+not_spam,"Aiden, happy birthday! Hope you have a great in the morning."
+not_spam,"Lily, just checking in, how's the notes coming along?"
 spam,URGENT! You have won a free tv. Tap here before it's too late (Ref#7141)
-ham,"Sam, can we reschedule our dinner to next Monday?"
-ham,Let me know if next Monday works for the the project review.
-ham,"Sorry for the delay, I'll have the groceries ready by at 3pm."
-ham,"Jordan, see you at the call, don't forget to bring the milk."
-ham,I'll call you after the interview to discuss the notes.
-ham,"Priya, hey, are we still on for the meeting this evening?"
+not_spam,"Sam, can we reschedule our dinner to next Monday?"
+not_spam,Let me know if next Monday works for the the project review.
+not_spam,"Sorry for the delay, I'll have the groceries ready by at 3pm."
+not_spam,"Jordan, see you at the call, don't forget to bring the milk."
+not_spam,I'll call you after the interview to discuss the notes.
+not_spam,"Priya, hey, are we still on for the meeting this evening?"
 spam,"Notice! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#6067)"
-ham,Can we reschedule our practice to at 3pm?
+not_spam,Can we reschedule our practice to at 3pm?
 spam,Limited Time! You've been selected to receive a $2500 prize. Login now to secure your reward (Ref#7843)
-ham,Can we reschedule our lunch to this weekend?
-ham,"Nisha, let me know if this evening works for the the interview."
+not_spam,Can we reschedule our lunch to this weekend?
+not_spam,"Nisha, let me know if this evening works for the the interview."
 spam,"Congratulations! Click here to activate your free trial. Limited spots available, act fast (Ref#4524)"
-ham,Can you send me the invoice before tonight?
-ham,Can you send me the groceries before at 3pm?
+not_spam,Can you send me the invoice before tonight?
+not_spam,Can you send me the groceries before at 3pm?
 spam,"Act Now! You have 3 unread messages waiting, click to view. Reply STOP to opt out or CLAIM to continue (Ref#5917)"
 spam,Attention! Click here to activate your free trial. Don't miss this one-time offer (Ref#4737)
 spam,"ALERT! Your car warranty is about to expire, renew now. Don't miss this one-time offer (Ref#3828)"
-ham,"Priya, let's catch up tomorrow, it's been a while."
+not_spam,"Priya, let's catch up tomorrow, it's been a while."
 spam,Important! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#9190)
-ham,"Nisha, don't forget to grab some coffee on your way home."
+not_spam,"Nisha, don't forget to grab some coffee on your way home."
 spam,"Notice! Earn $5000 a week working from home, no experience needed. Don't miss this one-time offer (Ref#2269)"
 spam,ALERT! Your loan of $2500 has been pre-approved. Click here to claim now (Ref#9470)
 spam,"Act Now! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#1969)"
-ham,"See you at the interview, don't forget to bring the milk."
+not_spam,"See you at the interview, don't forget to bring the milk."
 spam,Important! Claim your free gift card before it expires. Tap here before it's too late (Ref#7783)
 spam,"Notice! You've unlocked a mystery gift, claim it today. Tap here before it's too late (Ref#8052)"
 spam,Act Now! You've been selected to receive a $2500 prize. Text YES to confirm (Ref#1877)
 spam,Attention! You've been selected to receive a $10000 prize. Text YES to confirm (Ref#8708)
-ham,"Sorry for the delay, I'll have the the file ready by at 3pm."
+not_spam,"Sorry for the delay, I'll have the the file ready by at 3pm."
 spam,"Reminder! You've unlocked a mystery gift, claim it today. Tap here before it's too late (Ref#4960)"
 spam,"Notice! Your package delivery failed, click to reschedule. Limited spots available, act fast (Ref#1006)"
-ham,Don't forget to drop off the package on your way home.
+not_spam,Don't forget to drop off the package on your way home.
 spam,"Important! Your car warranty is about to expire, renew now. Tap here before it's too late (Ref#8559)"
-ham,"Let's catch up this evening, it's been a while."
+not_spam,"Let's catch up this evening, it's been a while."
 spam,Notice! You have won a free tv. Click here to claim now (Ref#4752)
 spam,ALERT! Your refund of $900 is ready for processing. Tap here before it's too late (Ref#3937)
 spam,Act Now! Singles in your area want to chat with you tonight. Reply STOP to opt out or CLAIM to continue (Ref#3604)
-ham,"Aiden, see you at dinner, don't forget to bring the groceries."
-ham,"Nisha, let's catch up in the morning, it's been a while."
-ham,"The the interview has been moved to next Monday, see you then."
-ham,Meeting notes from the project review are attached.
+not_spam,"Aiden, see you at dinner, don't forget to bring the groceries."
+not_spam,"Nisha, let's catch up in the morning, it's been a while."
+not_spam,"The the interview has been moved to next Monday, see you then."
+not_spam,Meeting notes from the project review are attached.
 spam,"FREE! You've unlocked a mystery gift, claim it today. Don't miss this one-time offer (Ref#1186)"
 spam,WINNER! You qualify for a $2500 cash reward. Login now to secure your reward (Ref#8905)
 spam,Act Now! Click here to activate your free trial. Call now to redeem (Ref#3924)
-ham,I'll call you after dinner to discuss the report.
+not_spam,I'll call you after dinner to discuss the report.
 spam,Attention! Claim your free tv before it expires. Reply STOP to opt out or CLAIM to continue (Ref#7275)
-ham,"Sam, did you get a chance to look at the the file I sent?"
-ham,"Tom, attached is the milk for last month."
+not_spam,"Sam, did you get a chance to look at the the file I sent?"
+not_spam,"Tom, attached is the milk for last month."
 spam,Notice! Your refund of $2500 is ready for processing. Login now to secure your reward (Ref#9447)
-ham,"The the interview has been moved to in the morning, see you then."
+not_spam,"The the interview has been moved to in the morning, see you then."
 spam,URGENT! Claim your free voucher before it expires. Call now to redeem (Ref#3573)
 spam,Notice! You have won a free voucher. Text YES to confirm (Ref#7163)
-ham,"Nisha, can we reschedule our lunch to tonight?"
+not_spam,"Nisha, can we reschedule our lunch to tonight?"
 spam,Final Notice! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#5266)
-ham,Can you send me the report before at 3pm?
+not_spam,Can you send me the report before at 3pm?
 spam,"FREE! Your subscription payment failed, update your card now. Login now to secure your reward (Ref#5006)"
 spam,"Congratulations! You have won a free gift card. Limited spots available, act fast (Ref#1082)"
-ham,Could you pick up invoice from the store?
-ham,"Lily, can we reschedule our the meeting to next Monday?"
+not_spam,Could you pick up invoice from the store?
+not_spam,"Lily, can we reschedule our the meeting to next Monday?"
 spam,"Notice! Your package delivery failed, click to reschedule. Click here to claim now (Ref#1958)"
 spam,"URGENT! Your loan of $10000 has been pre-approved. Limited spots available, act fast (Ref#8513)"
-ham,"Thanks for the the file earlier, really appreciate it."
-ham,"Alex, running a bit late for practice, be there in 10 minutes."
-ham,"Tom, thanks for the milk earlier, really appreciate it."
+not_spam,"Thanks for the the file earlier, really appreciate it."
+not_spam,"Alex, running a bit late for practice, be there in 10 minutes."
+not_spam,"Tom, thanks for the milk earlier, really appreciate it."
 spam,Final Notice! You have won a free laptop. Visit the link below to verify (Ref#7489)
-ham,"Lily, running a bit late for the meeting, be there in 10 minutes."
-ham,"Sam, hey, are we still on for the project review this evening?"
-ham,"Sam, i'll call you after lunch to discuss the groceries."
-ham,"Maria, great job on the presentation today, well done."
-ham,"Running a bit late for the meeting, be there in 10 minutes."
+not_spam,"Lily, running a bit late for the meeting, be there in 10 minutes."
+not_spam,"Sam, hey, are we still on for the project review this evening?"
+not_spam,"Sam, i'll call you after lunch to discuss the groceries."
+not_spam,"Maria, great job on the presentation today, well done."
+not_spam,"Running a bit late for the meeting, be there in 10 minutes."
 spam,"ALERT! Your subscription payment failed, update your card now. Tap here before it's too late (Ref#3772)"
-ham,"Nisha, great job on the notes today, well done."
+not_spam,"Nisha, great job on the notes today, well done."
 spam,ALERT! Claim your free smartwatch before it expires. Call now to redeem (Ref#2870)
-ham,"Nisha, happy birthday! Hope you have a great this evening."
+not_spam,"Nisha, happy birthday! Hope you have a great this evening."
 spam,"Attention! You've unlocked a mystery gift, claim it today. Click here to claim now (Ref#4902)"
-ham,Can you send me the notes before this evening?
+not_spam,Can you send me the notes before this evening?
 spam,ALERT! Your loan of $500 has been pre-approved. Visit the link below to verify (Ref#3625)
 spam,"Congratulations! You have 5 unread messages waiting, click to view. Limited spots available, act fast (Ref#5333)"
-ham,"Aiden, can you send me the groceries before at 3pm?"
+not_spam,"Aiden, can you send me the groceries before at 3pm?"
 spam,Limited Time! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#8062)
 spam,Attention! You've been chosen for an exclusive investment opportunity. Login now to secure your reward (Ref#9261)
 spam,"ALERT! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#7248)"
-ham,"Chris, meeting notes from dinner are attached."
-ham,"Lily, let me know if next Monday works for the the call."
+not_spam,"Chris, meeting notes from dinner are attached."
+not_spam,"Lily, let me know if next Monday works for the the call."
 spam,"Notice! Get 50% off all medications, no prescription needed. Limited spots available, act fast (Ref#7131)"
 spam,"FREE! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#3669)"
-ham,"Alex, let's catch up at 3pm, it's been a while."
+not_spam,"Alex, let's catch up at 3pm, it's been a while."
 spam,Congratulations! Your loan of $900 has been pre-approved. Tap here before it's too late (Ref#2461)
 spam,"ALERT! Singles in your area want to chat with you tonight. Limited spots available, act fast (Ref#2604)"
 spam,ALERT! Your account will be suspended unless you verify now. Reply STOP to opt out or CLAIM to continue (Ref#9740)
-ham,"Just checking in, how's the report coming along?"
-ham,"Nisha, happy birthday! Hope you have a great tonight."
-ham,I'll call you after the project review to discuss the documents.
+not_spam,"Just checking in, how's the report coming along?"
+not_spam,"Nisha, happy birthday! Hope you have a great tonight."
+not_spam,I'll call you after the project review to discuss the documents.
 spam,"FREE! Your package delivery failed, click to reschedule. Login now to secure your reward (Ref#1960)"
-ham,"Jordan, meeting notes from the call are attached."
-ham,"Sorry for the delay, I'll have the report ready by at 3pm."
-ham,"Maria, can you send me the groceries before this evening?"
+not_spam,"Jordan, meeting notes from the call are attached."
+not_spam,"Sorry for the delay, I'll have the report ready by at 3pm."
+not_spam,"Maria, can you send me the groceries before this evening?"
 spam,"Act Now! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#6968)"
 spam,Important! You qualify for a $500 cash reward. Call now to redeem (Ref#9266)
-ham,Happy birthday! Hope you have a great tonight.
+not_spam,Happy birthday! Hope you have a great tonight.
 spam,Congratulations! You've been selected to receive a $5000 prize. Don't miss this one-time offer (Ref#5055)
 spam,"Final Notice! You have 3 unread messages waiting, click to view. Visit the link below to verify (Ref#9586)"
 spam,"WINNER! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#3112)"
 spam,Attention! Click here to activate your free trial. Text YES to confirm (Ref#4804)
-ham,"Thanks for the milk earlier, really appreciate it."
-ham,"The the project review has been moved to in the morning, see you then."
+not_spam,"Thanks for the milk earlier, really appreciate it."
+not_spam,"The the project review has been moved to in the morning, see you then."
 spam,Attention! You qualify for a $5000 cash reward. Text YES to confirm (Ref#3712)
-ham,"Thanks for the groceries earlier, really appreciate it."
-ham,"Jordan, let me know if at 3pm works for the the project review."
-ham,"The dinner has been moved to tomorrow, see you then."
+not_spam,"Thanks for the groceries earlier, really appreciate it."
+not_spam,"Jordan, let me know if at 3pm works for the the project review."
+not_spam,"The dinner has been moved to tomorrow, see you then."
 spam,WINNER! Verify your bank details to avoid account closure. Don't miss this one-time offer (Ref#8439)
 spam,Important! Your account will be suspended unless you verify now. Login now to secure your reward (Ref#6068)
 spam,"Reminder! Earn $900 a week working from home, no experience needed. Click here to claim now (Ref#8614)"
 spam,Act Now! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#4271)
 spam,Act Now! You've been chosen for an exclusive investment opportunity. Don't miss this one-time offer (Ref#6272)
 spam,"URGENT! You have 7 unread messages waiting, click to view. Visit the link below to verify (Ref#9085)"
-ham,"Nisha, attached is the invoice for last month."
-ham,"Jordan, don't forget to call the plumber on your way home."
-ham,"Maria, thanks for the milk earlier, really appreciate it."
+not_spam,"Nisha, attached is the invoice for last month."
+not_spam,"Jordan, don't forget to call the plumber on your way home."
+not_spam,"Maria, thanks for the milk earlier, really appreciate it."
 spam,Congratulations! Verify your bank details to avoid account closure. Reply STOP to opt out or CLAIM to continue (Ref#4430)
 spam,"ALERT! Your package delivery failed, click to reschedule. Visit the link below to verify (Ref#4847)"
 spam,WINNER! You have won a free tv. Don't miss this one-time offer (Ref#3037)
-ham,"Aiden, don't forget to drop off the package on your way home."
-ham,"Jordan, meeting notes from dinner are attached."
+not_spam,"Aiden, don't forget to drop off the package on your way home."
+not_spam,"Jordan, meeting notes from dinner are attached."
 spam,Act Now! Claim your free smartwatch before it expires. Login now to secure your reward (Ref#1340)
-ham,"Hey, are we still on for lunch tonight?"
+not_spam,"Hey, are we still on for lunch tonight?"
 spam,Congratulations! Click here to activate your free trial. Click here to claim now (Ref#8785)
 spam,"ALERT! Singles in your area want to chat with you tonight. Limited spots available, act fast (Ref#4471)"
-ham,"Lily, loved catching up with you at practice yesterday."
+not_spam,"Lily, loved catching up with you at practice yesterday."
 spam,Attention! You qualify for a $10000 cash reward. Click here to claim now (Ref#4585)
-ham,"Alex, meeting notes from lunch are attached."
-ham,"Hey, are we still on for the interview next Monday?"
-ham,"Jordan, loved catching up with you at the interview yesterday."
+not_spam,"Alex, meeting notes from lunch are attached."
+not_spam,"Hey, are we still on for the interview next Monday?"
+not_spam,"Jordan, loved catching up with you at the interview yesterday."
 spam,Important! Singles in your area want to chat with you tonight. Login now to secure your reward (Ref#8925)
-ham,Did you get a chance to look at the report I sent?
+not_spam,Did you get a chance to look at the report I sent?
 spam,"Act Now! You have won a free gift card. Limited spots available, act fast (Ref#4354)"
-ham,"Nisha, see you at dinner, don't forget to bring the notes."
+not_spam,"Nisha, see you at dinner, don't forget to bring the notes."
 spam,"Reminder! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#8933)"
-ham,I'll call you after the call to discuss the the file.
-ham,Can you send me the invoice before at 3pm?
+not_spam,I'll call you after the call to discuss the the file.
+not_spam,Can you send me the invoice before at 3pm?
 spam,"Reminder! Your car warranty is about to expire, renew now. Limited spots available, act fast (Ref#1507)"
 spam,"ALERT! Get 50% off all medications, no prescription needed. Reply STOP to opt out or CLAIM to continue (Ref#3337)"
 spam,Final Notice! Your loan of $1000 has been pre-approved. Don't miss this one-time offer (Ref#6759)
 spam,"Notice! Your loan of $2500 has been pre-approved. Limited spots available, act fast (Ref#7552)"
-ham,"Lily, did you get a chance to look at the report I sent?"
+not_spam,"Lily, did you get a chance to look at the report I sent?"
 spam,WINNER! Claim your free voucher before it expires. Don't miss this one-time offer (Ref#5484)
-ham,Loved catching up with you at lunch yesterday.
+not_spam,Loved catching up with you at lunch yesterday.
 spam,Act Now! You've been chosen for an exclusive investment opportunity. Visit the link below to verify (Ref#8794)
 spam,WINNER! You've been selected to receive a $10000 prize. Visit the link below to verify (Ref#4225)
-ham,"See you at practice, don't forget to bring the notes."
-ham,"Maria, sorry for the delay, I'll have the groceries ready by at 3pm."
-ham,"Priya, i'll call you after the meeting to discuss the report."
+not_spam,"See you at practice, don't forget to bring the notes."
+not_spam,"Maria, sorry for the delay, I'll have the groceries ready by at 3pm."
+not_spam,"Priya, i'll call you after the meeting to discuss the report."
 spam,"Congratulations! You have 3 unread messages waiting, click to view. Text YES to confirm (Ref#7505)"
 spam,"Final Notice! Your package delivery failed, click to reschedule. Click here to claim now (Ref#4747)"
-ham,Can you send me the groceries before tomorrow?
+not_spam,Can you send me the groceries before tomorrow?
 spam,ALERT! Verify your bank details to avoid account closure. Click here to claim now (Ref#2790)
-ham,"Chris, can you send me the invoice before at 3pm?"
-ham,"Aiden, can we reschedule our the interview to next Monday?"
-ham,"Lily, can you send me the documents before next Monday?"
+not_spam,"Chris, can you send me the invoice before at 3pm?"
+not_spam,"Aiden, can we reschedule our the interview to next Monday?"
+not_spam,"Lily, can you send me the documents before next Monday?"
 spam,"Attention! Get 50% off all medications, no prescription needed. Call now to redeem (Ref#4643)"
-ham,I'll call you after the project review to discuss the the file.
-ham,Attached is the groceries for last month.
+not_spam,I'll call you after the project review to discuss the the file.
+not_spam,Attached is the groceries for last month.
 spam,Congratulations! Click here to activate your free trial. Login now to secure your reward (Ref#2622)
-ham,"Aiden, loved catching up with you at the call yesterday."
-ham,Let me know if tomorrow works for the the interview.
-ham,"Tom, can we reschedule our the interview to at 3pm?"
-ham,Can we reschedule our the call to this evening?
+not_spam,"Aiden, loved catching up with you at the call yesterday."
+not_spam,Let me know if tomorrow works for the the interview.
+not_spam,"Tom, can we reschedule our the interview to at 3pm?"
+not_spam,Can we reschedule our the call to this evening?
 spam,"Important! Earn $2500 a week working from home, no experience needed. Text YES to confirm (Ref#5744)"
-ham,Can we reschedule our the interview to this evening?
-ham,"Thanks for the notes earlier, really appreciate it."
+not_spam,Can we reschedule our the interview to this evening?
+not_spam,"Thanks for the notes earlier, really appreciate it."
 spam,Important! You qualify for a $5000 cash reward. Don't miss this one-time offer (Ref#1254)
 spam,Notice! You qualify for a $500 cash reward. Don't miss this one-time offer (Ref#6753)
-ham,"Sam, hey, are we still on for the meeting at 3pm?"
-ham,"Running a bit late for the call, be there in 10 minutes."
+not_spam,"Sam, hey, are we still on for the meeting at 3pm?"
+not_spam,"Running a bit late for the call, be there in 10 minutes."
 spam,Final Notice! You've been chosen for an exclusive investment opportunity. Click here to claim now (Ref#5781)
 spam,Reminder! You qualify for a $5000 cash reward. Don't miss this one-time offer (Ref#8837)
 spam,ALERT! Your loan of $1000 has been pre-approved. Tap here before it's too late (Ref#4287)
-ham,"The the call has been moved to this weekend, see you then."
-ham,Can you send me the the file before at 3pm?
+not_spam,"The the call has been moved to this weekend, see you then."
+not_spam,Can you send me the the file before at 3pm?
 spam,"ALERT! You have won a free iphone. Limited spots available, act fast (Ref#7491)"
-ham,"Sorry for the delay, I'll have the documents ready by next Monday."
+not_spam,"Sorry for the delay, I'll have the documents ready by next Monday."
 spam,"Final Notice! Get 70% off all medications, no prescription needed. Reply STOP to opt out or CLAIM to continue (Ref#3341)"
-ham,"Aiden, meeting notes from practice are attached."
-ham,"Tom, running a bit late for the interview, be there in 10 minutes."
+not_spam,"Aiden, meeting notes from practice are attached."
+not_spam,"Tom, running a bit late for the interview, be there in 10 minutes."
 spam,Act Now! Claim your free laptop before it expires. Text YES to confirm (Ref#6707)
-ham,"Alex, see you at the interview, don't forget to bring the report."
-ham,"Chris, could you pick up report from the store?"
+not_spam,"Alex, see you at the interview, don't forget to bring the report."
+not_spam,"Chris, could you pick up report from the store?"
 spam,FREE! You have won a free iphone. Reply STOP to opt out or CLAIM to continue (Ref#4346)
 spam,Congratulations! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#5011)
 spam,Limited Time! You've been chosen for an exclusive investment opportunity. Login now to secure your reward (Ref#4576)
 spam,Reminder! Singles in your area want to chat with you tonight. Visit the link below to verify (Ref#8533)
 spam,"ALERT! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#8334)"
 spam,Attention! Singles in your area want to chat with you tonight. Call now to redeem (Ref#1994)
-ham,"Maria, just checking in, how's the invoice coming along?"
+not_spam,"Maria, just checking in, how's the invoice coming along?"
 spam,Final Notice! Click here to activate your free trial. Visit the link below to verify (Ref#6415)
-ham,"Chris, can you send me the presentation before in the morning?"
-ham,"Tom, did you get a chance to look at the documents I sent?"
-ham,"Lily, let's catch up this evening, it's been a while."
+not_spam,"Chris, can you send me the presentation before in the morning?"
+not_spam,"Tom, did you get a chance to look at the documents I sent?"
+not_spam,"Lily, let's catch up this evening, it's been a while."
 spam,Act Now! Your loan of $10000 has been pre-approved. Don't miss this one-time offer (Ref#6661)
 spam,"Important! You have 7 unread messages waiting, click to view. Text YES to confirm (Ref#5806)"
-ham,"Sorry for the delay, I'll have the report ready by this evening."
-ham,Can we reschedule our lunch to at 3pm?
-ham,Can you send me the documents before in the morning?
+not_spam,"Sorry for the delay, I'll have the report ready by this evening."
+not_spam,Can we reschedule our lunch to at 3pm?
+not_spam,Can you send me the documents before in the morning?
 spam,Congratulations! Claim your free gift card before it expires. Reply STOP to opt out or CLAIM to continue (Ref#8543)
 spam,WINNER! Your account will be suspended unless you verify now. Call now to redeem (Ref#4018)
 spam,"Notice! Click here to activate your free trial. Limited spots available, act fast (Ref#3450)"
 spam,"Reminder! You have 3 unread messages waiting, click to view. Reply STOP to opt out or CLAIM to continue (Ref#3616)"
 spam,Notice! Claim your free voucher before it expires. Visit the link below to verify (Ref#1999)
-ham,"Tom, let's catch up in the morning, it's been a while."
-ham,"Chris, thanks for the presentation earlier, really appreciate it."
-ham,"Hey, are we still on for practice next Monday?"
-ham,"Sam, did you get a chance to look at the milk I sent?"
+not_spam,"Tom, let's catch up in the morning, it's been a while."
+not_spam,"Chris, thanks for the presentation earlier, really appreciate it."
+not_spam,"Hey, are we still on for practice next Monday?"
+not_spam,"Sam, did you get a chance to look at the milk I sent?"
 spam,Important! Your loan of $5000 has been pre-approved. Call now to redeem (Ref#3200)
 spam,WINNER! You qualify for a $5000 cash reward. Login now to secure your reward (Ref#8821)
 spam,ALERT! You qualify for a $500 cash reward. Reply STOP to opt out or CLAIM to continue (Ref#3151)
 spam,URGENT! Click here to activate your free trial. Visit the link below to verify (Ref#9680)
-ham,"Sam, i'll call you after dinner to discuss the invoice."
-ham,"Nisha, meeting notes from the interview are attached."
-ham,"Chris, did you get a chance to look at the milk I sent?"
-ham,"Let's catch up next Monday, it's been a while."
+not_spam,"Sam, i'll call you after dinner to discuss the invoice."
+not_spam,"Nisha, meeting notes from the interview are attached."
+not_spam,"Chris, did you get a chance to look at the milk I sent?"
+not_spam,"Let's catch up next Monday, it's been a while."
 spam,Important! Your refund of $10000 is ready for processing. Tap here before it's too late (Ref#8636)
-ham,"Nisha, just checking in, how's the milk coming along?"
-ham,"Jordan, i'll call you after lunch to discuss the notes."
-ham,"Lily, can we reschedule our lunch to tomorrow?"
-ham,"Sam, can you send me the milk before this evening?"
+not_spam,"Nisha, just checking in, how's the milk coming along?"
+not_spam,"Jordan, i'll call you after lunch to discuss the notes."
+not_spam,"Lily, can we reschedule our lunch to tomorrow?"
+not_spam,"Sam, can you send me the milk before this evening?"
 spam,Act Now! You qualify for a $900 cash reward. Login now to secure your reward (Ref#2168)
-ham,"Jordan, i'll call you after practice to discuss the milk."
-ham,"Lily, can we reschedule our lunch to this weekend?"
+not_spam,"Jordan, i'll call you after practice to discuss the milk."
+not_spam,"Lily, can we reschedule our lunch to this weekend?"
 spam,Reminder! Your refund of $500 is ready for processing. Don't miss this one-time offer (Ref#2490)
-ham,Let me know if this evening works for the lunch.
-ham,Attached is the the file for last month.
+not_spam,Let me know if this evening works for the lunch.
+not_spam,Attached is the the file for last month.
 spam,"Notice! You have 3 unread messages waiting, click to view. Click here to claim now (Ref#5361)"
-ham,"Priya, can you send me the report before in the morning?"
+not_spam,"Priya, can you send me the report before in the morning?"
 spam,"Important! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#6666)"
-ham,"Nisha, attached is the notes for last month."
+not_spam,"Nisha, attached is the notes for last month."
 spam,"Attention! Your package delivery failed, click to reschedule. Call now to redeem (Ref#9465)"
 spam,Limited Time! Your loan of $5000 has been pre-approved. Reply STOP to opt out or CLAIM to continue (Ref#2552)
-ham,"Maria, the lunch has been moved to in the morning, see you then."
+not_spam,"Maria, the lunch has been moved to in the morning, see you then."
 spam,"URGENT! Your subscription payment failed, update your card now. Call now to redeem (Ref#3446)"
-ham,"Nisha, can we reschedule our practice to in the morning?"
-ham,"Hey, are we still on for the meeting this weekend?"
-ham,"Lily, just checking in, how's the presentation coming along?"
+not_spam,"Nisha, can we reschedule our practice to in the morning?"
+not_spam,"Hey, are we still on for the meeting this weekend?"
+not_spam,"Lily, just checking in, how's the presentation coming along?"
 spam,"Reminder! Your package delivery failed, click to reschedule. Reply STOP to opt out or CLAIM to continue (Ref#4869)"
-ham,"Tom, don't forget to pick up milk on your way home."
-ham,"Sam, running a bit late for practice, be there in 10 minutes."
-ham,"The the project review has been moved to at 3pm, see you then."
+not_spam,"Tom, don't forget to pick up milk on your way home."
+not_spam,"Sam, running a bit late for practice, be there in 10 minutes."
+not_spam,"The the project review has been moved to at 3pm, see you then."
 spam,"URGENT! You've been chosen for an exclusive investment opportunity. Limited spots available, act fast (Ref#4389)"
-ham,"The lunch has been moved to tonight, see you then."
+not_spam,"The lunch has been moved to tonight, see you then."
 spam,"Reminder! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#9015)"
 spam,"Notice! Your package delivery failed, click to reschedule. Limited spots available, act fast (Ref#2764)"
 spam,Attention! Your account will be suspended unless you verify now. Text YES to confirm (Ref#5578)
-ham,"See you at the interview, don't forget to bring the presentation."
+not_spam,"See you at the interview, don't forget to bring the presentation."
 spam,"Act Now! Your package delivery failed, click to reschedule. Click here to claim now (Ref#7936)"
 spam,"Reminder! You've unlocked a mystery gift, claim it today. Call now to redeem (Ref#7730)"
-ham,"Tom, can we reschedule our the project review to in the morning?"
-ham,"Lily, meeting notes from the call are attached."
-ham,Can we reschedule our the call to tomorrow?
+not_spam,"Tom, can we reschedule our the project review to in the morning?"
+not_spam,"Lily, meeting notes from the call are attached."
+not_spam,Can we reschedule our the call to tomorrow?
 spam,Act Now! Your loan of $2500 has been pre-approved. Login now to secure your reward (Ref#8775)
-ham,"Maria, did you get a chance to look at the invoice I sent?"
+not_spam,"Maria, did you get a chance to look at the invoice I sent?"
 spam,"Final Notice! You have 7 unread messages waiting, click to view. Limited spots available, act fast (Ref#9011)"
 spam,"Important! You've unlocked a mystery gift, claim it today. Click here to claim now (Ref#6309)"
-ham,Happy birthday! Hope you have a great at 3pm.
-ham,"Sam, hey, are we still on for the call this evening?"
-ham,"Alex, attached is the the file for last month."
+not_spam,Happy birthday! Hope you have a great at 3pm.
+not_spam,"Sam, hey, are we still on for the call this evening?"
+not_spam,"Alex, attached is the the file for last month."
 spam,Limited Time! Your account will be suspended unless you verify now. Don't miss this one-time offer (Ref#4519)
-ham,"Maria, running a bit late for the project review, be there in 10 minutes."
+not_spam,"Maria, running a bit late for the project review, be there in 10 minutes."
 spam,Important! Click here to activate your free trial. Call now to redeem (Ref#6642)
-ham,"Sam, let me know if this evening works for the practice."
+not_spam,"Sam, let me know if this evening works for the practice."
 spam,Limited Time! Your refund of $900 is ready for processing. Visit the link below to verify (Ref#5968)
 spam,Reminder! You qualify for a $500 cash reward. Tap here before it's too late (Ref#7481)
-ham,"Maria, great job on the documents today, well done."
+not_spam,"Maria, great job on the documents today, well done."
 spam,"FREE! You've unlocked a mystery gift, claim it today. Reply STOP to opt out or CLAIM to continue (Ref#7982)"
-ham,"Tom, can you send me the presentation before tonight?"
-ham,Can we reschedule our the interview to tonight?
-ham,"Chris, thanks for the invoice earlier, really appreciate it."
-ham,"See you at the interview, don't forget to bring the invoice."
-ham,"Tom, can you send me the groceries before tonight?"
-ham,Attached is the report for last month.
+not_spam,"Tom, can you send me the presentation before tonight?"
+not_spam,Can we reschedule our the interview to tonight?
+not_spam,"Chris, thanks for the invoice earlier, really appreciate it."
+not_spam,"See you at the interview, don't forget to bring the invoice."
+not_spam,"Tom, can you send me the groceries before tonight?"
+not_spam,Attached is the report for last month.
 spam,Congratulations! You've been chosen for an exclusive investment opportunity. Don't miss this one-time offer (Ref#3381)
-ham,"Jordan, happy birthday! Hope you have a great tonight."
-ham,"Nisha, i'll call you after the call to discuss the milk."
-ham,Attached is the milk for last month.
-ham,"Chris, great job on the invoice today, well done."
-ham,"Alex, thanks for the notes earlier, really appreciate it."
-ham,"Sam, see you at lunch, don't forget to bring the presentation."
-ham,"Just checking in, how's the the file coming along?"
+not_spam,"Jordan, happy birthday! Hope you have a great tonight."
+not_spam,"Nisha, i'll call you after the call to discuss the milk."
+not_spam,Attached is the milk for last month.
+not_spam,"Chris, great job on the invoice today, well done."
+not_spam,"Alex, thanks for the notes earlier, really appreciate it."
+not_spam,"Sam, see you at lunch, don't forget to bring the presentation."
+not_spam,"Just checking in, how's the the file coming along?"
 spam,FREE! You have won a free voucher. Click here to claim now (Ref#8225)
-ham,Let me know if tonight works for the dinner.
-ham,"Chris, let's catch up tomorrow, it's been a while."
+not_spam,Let me know if tonight works for the dinner.
+not_spam,"Chris, let's catch up tomorrow, it's been a while."
 spam,"URGENT! You have 12 unread messages waiting, click to view. Limited spots available, act fast (Ref#7347)"
-ham,"Nisha, could you pick up groceries from the store?"
+not_spam,"Nisha, could you pick up groceries from the store?"
 spam,Congratulations! Claim your free smartwatch before it expires. Text YES to confirm (Ref#7221)
 spam,"ALERT! You've unlocked a mystery gift, claim it today. Reply STOP to opt out or CLAIM to continue (Ref#2771)"
-ham,Can you send me the report before this evening?
+not_spam,Can you send me the report before this evening?
 spam,Final Notice! You've been selected to receive a $5000 prize. Don't miss this one-time offer (Ref#4185)
-ham,Can we reschedule our lunch to tonight?
-ham,"Chris, great job on the presentation today, well done."
+not_spam,Can we reschedule our lunch to tonight?
+not_spam,"Chris, great job on the presentation today, well done."
 spam,URGENT! Verify your bank details to avoid account closure. Login now to secure your reward (Ref#8007)
-ham,"Nisha, sorry for the delay, I'll have the documents ready by tomorrow."
-ham,"Let's catch up tonight, it's been a while."
+not_spam,"Nisha, sorry for the delay, I'll have the documents ready by tomorrow."
+not_spam,"Let's catch up tonight, it's been a while."
 spam,"Attention! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#3517)"
 spam,Attention! Click here to activate your free trial. Don't miss this one-time offer (Ref#1410)
-ham,"Hey, are we still on for lunch in the morning?"
-ham,Attached is the presentation for last month.
+not_spam,"Hey, are we still on for lunch in the morning?"
+not_spam,Attached is the presentation for last month.
 spam,"FREE! You have 3 unread messages waiting, click to view. Limited spots available, act fast (Ref#7873)"
 spam,"ALERT! You've unlocked a mystery gift, claim it today. Call now to redeem (Ref#6771)"
 spam,Important! You've been chosen for an exclusive investment opportunity. Click here to claim now (Ref#7035)
-ham,"The dinner has been moved to next Monday, see you then."
+not_spam,"The dinner has been moved to next Monday, see you then."
 spam,Notice! You have won a free cruise vacation. Text YES to confirm (Ref#4908)
-ham,"Lily, happy birthday! Hope you have a great next Monday."
-ham,"Sam, i'll call you after the meeting to discuss the documents."
-ham,Let me know if next Monday works for the the interview.
+not_spam,"Lily, happy birthday! Hope you have a great next Monday."
+not_spam,"Sam, i'll call you after the meeting to discuss the documents."
+not_spam,Let me know if next Monday works for the the interview.
 spam,"URGENT! Get 80% off all medications, no prescription needed. Login now to secure your reward (Ref#3692)"
-ham,"Sam, great job on the the file today, well done."
-ham,"The practice has been moved to next Monday, see you then."
-ham,"Aiden, see you at dinner, don't forget to bring the documents."
+not_spam,"Sam, great job on the the file today, well done."
+not_spam,"The practice has been moved to next Monday, see you then."
+not_spam,"Aiden, see you at dinner, don't forget to bring the documents."
 spam,"Final Notice! Your subscription payment failed, update your card now. Tap here before it's too late (Ref#6326)"
 spam,Reminder! Your account will be suspended unless you verify now. Text YES to confirm (Ref#8573)
 spam,Congratulations! Verify your bank details to avoid account closure. Don't miss this one-time offer (Ref#3090)
 spam,"Act Now! Get 80% off all medications, no prescription needed. Tap here before it's too late (Ref#3662)"
-ham,Let me know if this evening works for the the meeting.
-ham,"Chris, attached is the the file for last month."
-ham,"Maria, meeting notes from the call are attached."
-ham,"Maria, just checking in, how's the groceries coming along?"
+not_spam,Let me know if this evening works for the the meeting.
+not_spam,"Chris, attached is the the file for last month."
+not_spam,"Maria, meeting notes from the call are attached."
+not_spam,"Maria, just checking in, how's the groceries coming along?"
 spam,"Act Now! Get 70% off all medications, no prescription needed. Click here to claim now (Ref#9655)"
-ham,"Nisha, hey, are we still on for the project review at 3pm?"
-ham,"Jordan, loved catching up with you at lunch yesterday."
+not_spam,"Nisha, hey, are we still on for the project review at 3pm?"
+not_spam,"Jordan, loved catching up with you at lunch yesterday."
 spam,Attention! Click here to activate your free trial. Don't miss this one-time offer (Ref#5843)
-ham,"Lily, loved catching up with you at dinner yesterday."
+not_spam,"Lily, loved catching up with you at dinner yesterday."
 spam,"URGENT! You've unlocked a mystery gift, claim it today. Login now to secure your reward (Ref#7997)"
-ham,"Priya, let me know if tonight works for the the call."
+not_spam,"Priya, let me know if tonight works for the the call."
 spam,Final Notice! You've been selected to receive a $10000 prize. Login now to secure your reward (Ref#6654)
 spam,"Limited Time! You've unlocked a mystery gift, claim it today. Visit the link below to verify (Ref#9341)"
-ham,"Nisha, hey, are we still on for the meeting in the morning?"
-ham,"See you at lunch, don't forget to bring the presentation."
-ham,"Priya, i'll call you after practice to discuss the documents."
+not_spam,"Nisha, hey, are we still on for the meeting in the morning?"
+not_spam,"See you at lunch, don't forget to bring the presentation."
+not_spam,"Priya, i'll call you after practice to discuss the documents."
 spam,Important! Your account will be suspended unless you verify now. Login now to secure your reward (Ref#7357)
-ham,"Sam, let me know if this evening works for the the meeting."
-ham,"The dinner has been moved to in the morning, see you then."
-ham,"Maria, can we reschedule our dinner to this weekend?"
+not_spam,"Sam, let me know if this evening works for the the meeting."
+not_spam,"The dinner has been moved to in the morning, see you then."
+not_spam,"Maria, can we reschedule our dinner to this weekend?"
 spam,"Reminder! You have 3 unread messages waiting, click to view. Click here to claim now (Ref#9664)"
-ham,Can we reschedule our lunch to tomorrow?
-ham,"Great job on the invoice today, well done."
-ham,I'll call you after the call to discuss the presentation.
+not_spam,Can we reschedule our lunch to tomorrow?
+not_spam,"Great job on the invoice today, well done."
+not_spam,I'll call you after the call to discuss the presentation.
 spam,Limited Time! You've been selected to receive a $5000 prize. Text YES to confirm (Ref#6304)
-ham,"Nisha, could you pick up milk from the store?"
+not_spam,"Nisha, could you pick up milk from the store?"
 spam,"Attention! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#1369)"
-ham,Can we reschedule our the meeting to this weekend?
-ham,"Tom, running a bit late for practice, be there in 10 minutes."
-ham,"Alex, can you send me the report before in the morning?"
-ham,"Sorry for the delay, I'll have the notes ready by this weekend."
-ham,"Hey, are we still on for the call in the morning?"
-ham,Let me know if in the morning works for the practice.
-ham,"Sorry for the delay, I'll have the presentation ready by this evening."
+not_spam,Can we reschedule our the meeting to this weekend?
+not_spam,"Tom, running a bit late for practice, be there in 10 minutes."
+not_spam,"Alex, can you send me the report before in the morning?"
+not_spam,"Sorry for the delay, I'll have the notes ready by this weekend."
+not_spam,"Hey, are we still on for the call in the morning?"
+not_spam,Let me know if in the morning works for the practice.
+not_spam,"Sorry for the delay, I'll have the presentation ready by this evening."
 spam,Important! Verify your bank details to avoid account closure. Text YES to confirm (Ref#3580)
 spam,"Act Now! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#5249)"
 spam,Congratulations! Click here to activate your free trial. Tap here before it's too late (Ref#1518)
-ham,"Alex, attached is the notes for last month."
+not_spam,"Alex, attached is the notes for last month."
 spam,"URGENT! Claim your free cruise vacation before it expires. Limited spots available, act fast (Ref#3906)"
-ham,"Alex, loved catching up with you at the call yesterday."
-ham,Don't forget to pick up milk on your way home.
-ham,"The the project review has been moved to tonight, see you then."
+not_spam,"Alex, loved catching up with you at the call yesterday."
+not_spam,Don't forget to pick up milk on your way home.
+not_spam,"The the project review has been moved to tonight, see you then."
 spam,"Important! Get 50% off all medications, no prescription needed. Text YES to confirm (Ref#9067)"
-ham,"Lily, can we reschedule our practice to tomorrow?"
+not_spam,"Lily, can we reschedule our practice to tomorrow?"
 spam,Notice! Verify your bank details to avoid account closure. Login now to secure your reward (Ref#4305)
 spam,ALERT! Click here to activate your free trial. Tap here before it's too late (Ref#5135)
-ham,"Tom, sorry for the delay, I'll have the invoice ready by in the morning."
+not_spam,"Tom, sorry for the delay, I'll have the invoice ready by in the morning."
 spam,"Final Notice! You have 3 unread messages waiting, click to view. Don't miss this one-time offer (Ref#7716)"
 spam,"URGENT! Singles in your area want to chat with you tonight. Limited spots available, act fast (Ref#5803)"
-ham,Let me know if at 3pm works for the lunch.
-ham,"Maria, i'll call you after practice to discuss the documents."
+not_spam,Let me know if at 3pm works for the lunch.
+not_spam,"Maria, i'll call you after practice to discuss the documents."
 spam,"Notice! You have 12 unread messages waiting, click to view. Tap here before it's too late (Ref#2999)"
 spam,"Important! Your subscription payment failed, update your card now. Call now to redeem (Ref#6081)"
 spam,Limited Time! Verify your bank details to avoid account closure. Call now to redeem (Ref#9943)
 spam,URGENT! You qualify for a $10000 cash reward. Don't miss this one-time offer (Ref#2259)
 spam,Limited Time! You've been chosen for an exclusive investment opportunity. Call now to redeem (Ref#9189)
-ham,"Nisha, loved catching up with you at the project review yesterday."
+not_spam,"Nisha, loved catching up with you at the project review yesterday."
 spam,"Congratulations! Your car warranty is about to expire, renew now. Call now to redeem (Ref#8901)"
-ham,"Priya, attached is the groceries for last month."
+not_spam,"Priya, attached is the groceries for last month."
 spam,"Congratulations! Your package delivery failed, click to reschedule. Text YES to confirm (Ref#6213)"
 spam,Reminder! You qualify for a $10000 cash reward. Call now to redeem (Ref#1311)
 spam,Act Now! You've been selected to receive a $900 prize. Reply STOP to opt out or CLAIM to continue (Ref#4373)
@@ -571,253 +571,253 @@ spam,ALERT! Click here to activate your free trial. Tap here before it's too lat
 spam,"FREE! Get 80% off all medications, no prescription needed. Tap here before it's too late (Ref#8965)"
 spam,Important! You have won a free laptop. Reply STOP to opt out or CLAIM to continue (Ref#4195)
 spam,"Act Now! Your car warranty is about to expire, renew now. Visit the link below to verify (Ref#3610)"
-ham,I'll call you after the call to discuss the documents.
+not_spam,I'll call you after the call to discuss the documents.
 spam,Final Notice! Your refund of $500 is ready for processing. Text YES to confirm (Ref#1404)
 spam,Reminder! Claim your free cruise vacation before it expires. Tap here before it's too late (Ref#5414)
 spam,"ALERT! Your subscription payment failed, update your card now. Reply STOP to opt out or CLAIM to continue (Ref#3105)"
 spam,"Act Now! Get 90% off all medications, no prescription needed. Tap here before it's too late (Ref#7865)"
 spam,Reminder! Your account will be suspended unless you verify now. Tap here before it's too late (Ref#3421)
-ham,"Alex, sorry for the delay, I'll have the notes ready by at 3pm."
-ham,"Aiden, let's catch up tonight, it's been a while."
+not_spam,"Alex, sorry for the delay, I'll have the notes ready by at 3pm."
+not_spam,"Aiden, let's catch up tonight, it's been a while."
 spam,Important! You've been selected to receive a $5000 prize. Call now to redeem (Ref#6947)
-ham,Loved catching up with you at the call yesterday.
+not_spam,Loved catching up with you at the call yesterday.
 spam,"Act Now! Your subscription payment failed, update your card now. Reply STOP to opt out or CLAIM to continue (Ref#9445)"
 spam,"Attention! You have 12 unread messages waiting, click to view. Reply STOP to opt out or CLAIM to continue (Ref#1993)"
-ham,"Nisha, happy birthday! Hope you have a great tomorrow."
-ham,"Aiden, can you send me the the file before at 3pm?"
-ham,"Aiden, hey, are we still on for dinner next Monday?"
+not_spam,"Nisha, happy birthday! Hope you have a great tomorrow."
+not_spam,"Aiden, can you send me the the file before at 3pm?"
+not_spam,"Aiden, hey, are we still on for dinner next Monday?"
 spam,Limited Time! You qualify for a $900 cash reward. Login now to secure your reward (Ref#1406)
 spam,ALERT! Singles in your area want to chat with you tonight. Tap here before it's too late (Ref#3238)
 spam,"Final Notice! Your package delivery failed, click to reschedule. Don't miss this one-time offer (Ref#5315)"
-ham,"Hey, are we still on for lunch tomorrow?"
+not_spam,"Hey, are we still on for lunch tomorrow?"
 spam,"Notice! Get 50% off all medications, no prescription needed. Limited spots available, act fast (Ref#2377)"
 spam,"Attention! Your car warranty is about to expire, renew now. Login now to secure your reward (Ref#9051)"
 spam,Notice! Singles in your area want to chat with you tonight. Click here to claim now (Ref#6060)
 spam,"URGENT! You've unlocked a mystery gift, claim it today. Tap here before it's too late (Ref#8424)"
-ham,"The the meeting has been moved to at 3pm, see you then."
+not_spam,"The the meeting has been moved to at 3pm, see you then."
 spam,Congratulations! Claim your free voucher before it expires. Login now to secure your reward (Ref#5067)
-ham,Can you send me the groceries before this weekend?
-ham,"See you at the project review, don't forget to bring the report."
-ham,"Maria, happy birthday! Hope you have a great tonight."
-ham,"Hey, are we still on for dinner tonight?"
+not_spam,Can you send me the groceries before this weekend?
+not_spam,"See you at the project review, don't forget to bring the report."
+not_spam,"Maria, happy birthday! Hope you have a great tonight."
+not_spam,"Hey, are we still on for dinner tonight?"
 spam,Congratulations! Singles in your area want to chat with you tonight. Visit the link below to verify (Ref#3461)
-ham,"Lily, can you send me the milk before tomorrow?"
+not_spam,"Lily, can you send me the milk before tomorrow?"
 spam,Act Now! You have won a free gift card. Click here to claim now (Ref#6843)
-ham,"Alex, just checking in, how's the groceries coming along?"
+not_spam,"Alex, just checking in, how's the groceries coming along?"
 spam,"FREE! Click here to activate your free trial. Limited spots available, act fast (Ref#3866)"
 spam,Limited Time! You've been selected to receive a $5000 prize. Tap here before it's too late (Ref#5892)
 spam,URGENT! Your account will be suspended unless you verify now. Login now to secure your reward (Ref#6954)
 spam,"FREE! Your package delivery failed, click to reschedule. Login now to secure your reward (Ref#9755)"
-ham,"Jordan, can we reschedule our the meeting to this weekend?"
+not_spam,"Jordan, can we reschedule our the meeting to this weekend?"
 spam,"FREE! Claim your free voucher before it expires. Limited spots available, act fast (Ref#7340)"
-ham,"Tom, sorry for the delay, I'll have the the file ready by this evening."
-ham,Could you pick up the file from the store?
-ham,"Nisha, don't forget to drop off the package on your way home."
-ham,"Maria, let's catch up next Monday, it's been a while."
+not_spam,"Tom, sorry for the delay, I'll have the the file ready by this evening."
+not_spam,Could you pick up the file from the store?
+not_spam,"Nisha, don't forget to drop off the package on your way home."
+not_spam,"Maria, let's catch up next Monday, it's been a while."
 spam,"Limited Time! Earn $10000 a week working from home, no experience needed. Call now to redeem (Ref#3069)"
-ham,"Tom, did you get a chance to look at the report I sent?"
-ham,"Alex, could you pick up notes from the store?"
+not_spam,"Tom, did you get a chance to look at the report I sent?"
+not_spam,"Alex, could you pick up notes from the store?"
 spam,"Important! Earn $2500 a week working from home, no experience needed. Visit the link below to verify (Ref#8740)"
 spam,Important! Your loan of $1000 has been pre-approved. Reply STOP to opt out or CLAIM to continue (Ref#6926)
 spam,Reminder! You qualify for a $5000 cash reward. Don't miss this one-time offer (Ref#2426)
 spam,Attention! You qualify for a $500 cash reward. Reply STOP to opt out or CLAIM to continue (Ref#6303)
-ham,"Sam, let me know if at 3pm works for the dinner."
+not_spam,"Sam, let me know if at 3pm works for the dinner."
 spam,Reminder! Your loan of $1000 has been pre-approved. Reply STOP to opt out or CLAIM to continue (Ref#9301)
 spam,"WINNER! Get 80% off all medications, no prescription needed. Tap here before it's too late (Ref#3419)"
-ham,"Lily, running a bit late for the interview, be there in 10 minutes."
+not_spam,"Lily, running a bit late for the interview, be there in 10 minutes."
 spam,"Final Notice! Get 50% off all medications, no prescription needed. Call now to redeem (Ref#4453)"
 spam,Congratulations! Your loan of $5000 has been pre-approved. Don't miss this one-time offer (Ref#2755)
 spam,URGENT! You have won a free cruise vacation. Tap here before it's too late (Ref#7274)
-ham,"Jordan, loved catching up with you at the call yesterday."
+not_spam,"Jordan, loved catching up with you at the call yesterday."
 spam,WINNER! You've been selected to receive a $900 prize. Text YES to confirm (Ref#8775)
 spam,URGENT! Your loan of $2500 has been pre-approved. Don't miss this one-time offer (Ref#8904)
-ham,Loved catching up with you at the meeting yesterday.
-ham,"Aiden, the dinner has been moved to tomorrow, see you then."
-ham,Loved catching up with you at practice yesterday.
+not_spam,Loved catching up with you at the meeting yesterday.
+not_spam,"Aiden, the dinner has been moved to tomorrow, see you then."
+not_spam,Loved catching up with you at practice yesterday.
 spam,"URGENT! You have 7 unread messages waiting, click to view. Reply STOP to opt out or CLAIM to continue (Ref#2084)"
 spam,ALERT! You've been selected to receive a $5000 prize. Reply STOP to opt out or CLAIM to continue (Ref#4770)
-ham,"Nisha, i'll call you after dinner to discuss the invoice."
+not_spam,"Nisha, i'll call you after dinner to discuss the invoice."
 spam,"Congratulations! Earn $1000 a week working from home, no experience needed. Tap here before it's too late (Ref#8426)"
-ham,"Hey, are we still on for the project review at 3pm?"
-ham,"Lily, can you send me the invoice before this weekend?"
-ham,"Priya, attached is the milk for last month."
-ham,Can we reschedule our lunch to this evening?
-ham,"Sam, attached is the report for last month."
+not_spam,"Hey, are we still on for the project review at 3pm?"
+not_spam,"Lily, can you send me the invoice before this weekend?"
+not_spam,"Priya, attached is the milk for last month."
+not_spam,Can we reschedule our lunch to this evening?
+not_spam,"Sam, attached is the report for last month."
 spam,"Congratulations! You have 5 unread messages waiting, click to view. Limited spots available, act fast (Ref#5029)"
 spam,"Notice! Earn $10000 a week working from home, no experience needed. Limited spots available, act fast (Ref#5442)"
 spam,Act Now! Your loan of $10000 has been pre-approved. Click here to claim now (Ref#1609)
-ham,"The the project review has been moved to this evening, see you then."
-ham,"Lily, thanks for the presentation earlier, really appreciate it."
-ham,"Chris, just checking in, how's the documents coming along?"
-ham,I'll call you after the meeting to discuss the groceries.
+not_spam,"The the project review has been moved to this evening, see you then."
+not_spam,"Lily, thanks for the presentation earlier, really appreciate it."
+not_spam,"Chris, just checking in, how's the documents coming along?"
+not_spam,I'll call you after the meeting to discuss the groceries.
 spam,WINNER! Your refund of $10000 is ready for processing. Login now to secure your reward (Ref#5593)
 spam,"Notice! Get 70% off all medications, no prescription needed. Tap here before it's too late (Ref#7125)"
-ham,"Sam, don't forget to pick up milk on your way home."
-ham,"Hey, are we still on for the interview this evening?"
+not_spam,"Sam, don't forget to pick up milk on your way home."
+not_spam,"Hey, are we still on for the interview this evening?"
 spam,"URGENT! Get 90% off all medications, no prescription needed. Call now to redeem (Ref#9490)"
 spam,"Act Now! Claim your free cruise vacation before it expires. Limited spots available, act fast (Ref#8298)"
-ham,Can you send me the documents before tonight?
+not_spam,Can you send me the documents before tonight?
 spam,"Reminder! Your account will be suspended unless you verify now. Limited spots available, act fast (Ref#7516)"
 spam,Act Now! Claim your free laptop before it expires. Login now to secure your reward (Ref#3529)
 spam,Reminder! Your refund of $1000 is ready for processing. Don't miss this one-time offer (Ref#3591)
 spam,"Attention! Earn $900 a week working from home, no experience needed. Limited spots available, act fast (Ref#2809)"
-ham,"Alex, hey, are we still on for the meeting in the morning?"
+not_spam,"Alex, hey, are we still on for the meeting in the morning?"
 spam,WINNER! You've been selected to receive a $1000 prize. Call now to redeem (Ref#3170)
-ham,"Jordan, just checking in, how's the documents coming along?"
-ham,"Aiden, happy birthday! Hope you have a great tomorrow."
-ham,"Sorry for the delay, I'll have the report ready by next Monday."
-ham,"Jordan, don't forget to drop off the package on your way home."
+not_spam,"Jordan, just checking in, how's the documents coming along?"
+not_spam,"Aiden, happy birthday! Hope you have a great tomorrow."
+not_spam,"Sorry for the delay, I'll have the report ready by next Monday."
+not_spam,"Jordan, don't forget to drop off the package on your way home."
 spam,URGENT! You qualify for a $2500 cash reward. Visit the link below to verify (Ref#5998)
-ham,"Nisha, thanks for the the file earlier, really appreciate it."
-ham,"Lily, sorry for the delay, I'll have the documents ready by tonight."
-ham,"Nisha, let me know if at 3pm works for the the call."
+not_spam,"Nisha, thanks for the the file earlier, really appreciate it."
+not_spam,"Lily, sorry for the delay, I'll have the documents ready by tonight."
+not_spam,"Nisha, let me know if at 3pm works for the the call."
 spam,URGENT! Claim your free cruise vacation before it expires. Don't miss this one-time offer (Ref#1321)
-ham,"The the interview has been moved to at 3pm, see you then."
+not_spam,"The the interview has been moved to at 3pm, see you then."
 spam,"Attention! You have 3 unread messages waiting, click to view. Click here to claim now (Ref#3955)"
-ham,"Sorry for the delay, I'll have the notes ready by next Monday."
+not_spam,"Sorry for the delay, I'll have the notes ready by next Monday."
 spam,WINNER! Singles in your area want to chat with you tonight. Tap here before it's too late (Ref#1955)
 spam,Attention! Click here to activate your free trial. Visit the link below to verify (Ref#7535)
-ham,"Priya, sorry for the delay, I'll have the invoice ready by at 3pm."
+not_spam,"Priya, sorry for the delay, I'll have the invoice ready by at 3pm."
 spam,"FREE! Your car warranty is about to expire, renew now. Text YES to confirm (Ref#1562)"
 spam,"Attention! Get 50% off all medications, no prescription needed. Login now to secure your reward (Ref#5190)"
-ham,Can we reschedule our the call to this weekend?
-ham,Let me know if this weekend works for the lunch.
+not_spam,Can we reschedule our the call to this weekend?
+not_spam,Let me know if this weekend works for the lunch.
 spam,Attention! Claim your free cruise vacation before it expires. Text YES to confirm (Ref#2722)
-ham,"Tom, see you at the meeting, don't forget to bring the notes."
+not_spam,"Tom, see you at the meeting, don't forget to bring the notes."
 spam,"Important! Your car warranty is about to expire, renew now. Text YES to confirm (Ref#3621)"
 spam,"Act Now! Your package delivery failed, click to reschedule. Call now to redeem (Ref#1794)"
-ham,"Aiden, attached is the groceries for last month."
-ham,I'll call you after practice to discuss the report.
+not_spam,"Aiden, attached is the groceries for last month."
+not_spam,I'll call you after practice to discuss the report.
 spam,Act Now! Singles in your area want to chat with you tonight. Call now to redeem (Ref#1370)
 spam,"Reminder! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#8139)"
-ham,"Running a bit late for the project review, be there in 10 minutes."
-ham,"Lily, attached is the the file for last month."
+not_spam,"Running a bit late for the project review, be there in 10 minutes."
+not_spam,"Lily, attached is the the file for last month."
 spam,Final Notice! Verify your bank details to avoid account closure. Call now to redeem (Ref#6985)
-ham,Happy birthday! Hope you have a great tomorrow.
+not_spam,Happy birthday! Hope you have a great tomorrow.
 spam,"Final Notice! Singles in your area want to chat with you tonight. Limited spots available, act fast (Ref#9596)"
-ham,Can you send me the presentation before tomorrow?
+not_spam,Can you send me the presentation before tomorrow?
 spam,Final Notice! Verify your bank details to avoid account closure. Tap here before it's too late (Ref#3264)
-ham,Did you get a chance to look at the invoice I sent?
+not_spam,Did you get a chance to look at the invoice I sent?
 spam,"Notice! Get 50% off all medications, no prescription needed. Tap here before it's too late (Ref#1096)"
 spam,"URGENT! Your subscription payment failed, update your card now. Tap here before it's too late (Ref#5256)"
 spam,Important! You've been selected to receive a $5000 prize. Visit the link below to verify (Ref#3262)
-ham,"Priya, see you at the project review, don't forget to bring the presentation."
+not_spam,"Priya, see you at the project review, don't forget to bring the presentation."
 spam,URGENT! You've been chosen for an exclusive investment opportunity. Login now to secure your reward (Ref#5094)
 spam,URGENT! You qualify for a $10000 cash reward. Login now to secure your reward (Ref#7132)
 spam,"ALERT! Your subscription payment failed, update your card now. Visit the link below to verify (Ref#5896)"
-ham,"See you at the meeting, don't forget to bring the report."
-ham,Let me know if tomorrow works for the dinner.
-ham,"Priya, thanks for the presentation earlier, really appreciate it."
+not_spam,"See you at the meeting, don't forget to bring the report."
+not_spam,Let me know if tomorrow works for the dinner.
+not_spam,"Priya, thanks for the presentation earlier, really appreciate it."
 spam,Congratulations! Verify your bank details to avoid account closure. Click here to claim now (Ref#4563)
 spam,"Important! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#7412)"
 spam,Act Now! Click here to activate your free trial. Tap here before it's too late (Ref#7471)
-ham,Can we reschedule our the meeting to this evening?
-ham,"Sorry for the delay, I'll have the groceries ready by tomorrow."
+not_spam,Can we reschedule our the meeting to this evening?
+not_spam,"Sorry for the delay, I'll have the groceries ready by tomorrow."
 spam,Important! Verify your bank details to avoid account closure. Visit the link below to verify (Ref#9291)
 spam,FREE! Your refund of $1000 is ready for processing. Login now to secure your reward (Ref#2557)
 spam,Limited Time! Verify your bank details to avoid account closure. Reply STOP to opt out or CLAIM to continue (Ref#6253)
-ham,"Nisha, thanks for the documents earlier, really appreciate it."
+not_spam,"Nisha, thanks for the documents earlier, really appreciate it."
 spam,"ALERT! You've unlocked a mystery gift, claim it today. Limited spots available, act fast (Ref#6128)"
-ham,"Tom, let me know if in the morning works for the the project review."
+not_spam,"Tom, let me know if in the morning works for the the project review."
 spam,"Attention! You have won a free smartwatch. Limited spots available, act fast (Ref#6866)"
-ham,"Chris, meeting notes from lunch are attached."
+not_spam,"Chris, meeting notes from lunch are attached."
 spam,"Attention! Your loan of $10000 has been pre-approved. Limited spots available, act fast (Ref#4918)"
-ham,"Lily, let me know if at 3pm works for the the meeting."
+not_spam,"Lily, let me know if at 3pm works for the the meeting."
 spam,WINNER! You've been chosen for an exclusive investment opportunity. Tap here before it's too late (Ref#8397)
-ham,"Nisha, hey, are we still on for the call this evening?"
-ham,"Hey, are we still on for dinner tomorrow?"
+not_spam,"Nisha, hey, are we still on for the call this evening?"
+not_spam,"Hey, are we still on for dinner tomorrow?"
 spam,"Notice! You've unlocked a mystery gift, claim it today. Click here to claim now (Ref#9892)"
 spam,"Reminder! Your package delivery failed, click to reschedule. Don't miss this one-time offer (Ref#7260)"
-ham,Let me know if next Monday works for the the call.
+not_spam,Let me know if next Monday works for the the call.
 spam,Important! Your refund of $10000 is ready for processing. Text YES to confirm (Ref#7138)
-ham,Don't forget to call the plumber on your way home.
-ham,Can you send me the the file before tomorrow?
+not_spam,Don't forget to call the plumber on your way home.
+not_spam,Can you send me the the file before tomorrow?
 spam,FREE! You've been chosen for an exclusive investment opportunity. Visit the link below to verify (Ref#8183)
 spam,Congratulations! Click here to activate your free trial. Reply STOP to opt out or CLAIM to continue (Ref#9079)
-ham,"Priya, don't forget to pick up milk on your way home."
-ham,"Just checking in, how's the presentation coming along?"
-ham,"Great job on the milk today, well done."
-ham,"Sorry for the delay, I'll have the documents ready by in the morning."
+not_spam,"Priya, don't forget to pick up milk on your way home."
+not_spam,"Just checking in, how's the presentation coming along?"
+not_spam,"Great job on the milk today, well done."
+not_spam,"Sorry for the delay, I'll have the documents ready by in the morning."
 spam,"Act Now! Get 90% off all medications, no prescription needed. Don't miss this one-time offer (Ref#8086)"
-ham,"Sorry for the delay, I'll have the the file ready by this weekend."
-ham,"Aiden, see you at the project review, don't forget to bring the presentation."
-ham,Can we reschedule our the meeting to next Monday?
-ham,Could you pick up documents from the store?
-ham,"The lunch has been moved to in the morning, see you then."
+not_spam,"Sorry for the delay, I'll have the the file ready by this weekend."
+not_spam,"Aiden, see you at the project review, don't forget to bring the presentation."
+not_spam,Can we reschedule our the meeting to next Monday?
+not_spam,Could you pick up documents from the store?
+not_spam,"The lunch has been moved to in the morning, see you then."
 spam,WINNER! You've been chosen for an exclusive investment opportunity. Reply STOP to opt out or CLAIM to continue (Ref#9645)
-ham,"Alex, could you pick up presentation from the store?"
+not_spam,"Alex, could you pick up presentation from the store?"
 spam,"Limited Time! Your package delivery failed, click to reschedule. Login now to secure your reward (Ref#5533)"
-ham,"Maria, attached is the presentation for last month."
+not_spam,"Maria, attached is the presentation for last month."
 spam,"Act Now! Get 70% off all medications, no prescription needed. Call now to redeem (Ref#6539)"
-ham,"Jordan, can we reschedule our the project review to tomorrow?"
-ham,"Tom, the the interview has been moved to in the morning, see you then."
+not_spam,"Jordan, can we reschedule our the project review to tomorrow?"
+not_spam,"Tom, the the interview has been moved to in the morning, see you then."
 spam,Limited Time! Your refund of $900 is ready for processing. Tap here before it's too late (Ref#6610)
 spam,Important! Claim your free laptop before it expires. Text YES to confirm (Ref#5638)
 spam,Important! Click here to activate your free trial. Tap here before it's too late (Ref#6431)
-ham,"Maria, sorry for the delay, I'll have the documents ready by tonight."
-ham,"Jordan, could you pick up notes from the store?"
-ham,Let me know if this weekend works for the the project review.
+not_spam,"Maria, sorry for the delay, I'll have the documents ready by tonight."
+not_spam,"Jordan, could you pick up notes from the store?"
+not_spam,Let me know if this weekend works for the the project review.
 spam,URGENT! Verify your bank details to avoid account closure. Click here to claim now (Ref#8728)
-ham,"Chris, can we reschedule our dinner to next Monday?"
+not_spam,"Chris, can we reschedule our dinner to next Monday?"
 spam,FREE! Your loan of $5000 has been pre-approved. Reply STOP to opt out or CLAIM to continue (Ref#1083)
 spam,"Act Now! Get 50% off all medications, no prescription needed. Text YES to confirm (Ref#2122)"
-ham,"Priya, can you send me the notes before at 3pm?"
-ham,"Sorry for the delay, I'll have the invoice ready by tonight."
-ham,"Alex, the lunch has been moved to at 3pm, see you then."
-ham,"Nisha, did you get a chance to look at the milk I sent?"
+not_spam,"Priya, can you send me the notes before at 3pm?"
+not_spam,"Sorry for the delay, I'll have the invoice ready by tonight."
+not_spam,"Alex, the lunch has been moved to at 3pm, see you then."
+not_spam,"Nisha, did you get a chance to look at the milk I sent?"
 spam,"Attention! Your car warranty is about to expire, renew now. Don't miss this one-time offer (Ref#1448)"
 spam,"ALERT! Your package delivery failed, click to reschedule. Reply STOP to opt out or CLAIM to continue (Ref#1775)"
-ham,"Tom, let me know if this weekend works for the practice."
+not_spam,"Tom, let me know if this weekend works for the practice."
 spam,Final Notice! Claim your free voucher before it expires. Visit the link below to verify (Ref#3641)
-ham,"Priya, can we reschedule our dinner to next Monday?"
+not_spam,"Priya, can we reschedule our dinner to next Monday?"
 spam,Limited Time! Click here to activate your free trial. Login now to secure your reward (Ref#7960)
 spam,"Important! Earn $5000 a week working from home, no experience needed. Login now to secure your reward (Ref#1490)"
-ham,Happy birthday! Hope you have a great next Monday.
-ham,"The practice has been moved to this evening, see you then."
+not_spam,Happy birthday! Hope you have a great next Monday.
+not_spam,"The practice has been moved to this evening, see you then."
 spam,Reminder! You've been selected to receive a $1000 prize. Click here to claim now (Ref#3843)
 spam,"URGENT! Your package delivery failed, click to reschedule. Don't miss this one-time offer (Ref#1134)"
 spam,Reminder! You've been selected to receive a $5000 prize. Login now to secure your reward (Ref#4365)
 spam,"ALERT! Your account will be suspended unless you verify now. Limited spots available, act fast (Ref#7232)"
 spam,Final Notice! Your loan of $2500 has been pre-approved. Visit the link below to verify (Ref#3942)
 spam,Limited Time! Your account will be suspended unless you verify now. Click here to claim now (Ref#7444)
-ham,"Nisha, i'll call you after the interview to discuss the documents."
-ham,"Sam, the the call has been moved to in the morning, see you then."
-ham,"Sam, could you pick up presentation from the store?"
-ham,"Priya, let me know if tonight works for the the project review."
-ham,I'll call you after the meeting to discuss the presentation.
-ham,Can we reschedule our practice to this evening?
+not_spam,"Nisha, i'll call you after the interview to discuss the documents."
+not_spam,"Sam, the the call has been moved to in the morning, see you then."
+not_spam,"Sam, could you pick up presentation from the store?"
+not_spam,"Priya, let me know if tonight works for the the project review."
+not_spam,I'll call you after the meeting to discuss the presentation.
+not_spam,Can we reschedule our practice to this evening?
 spam,Notice! You have won a free cruise vacation. Call now to redeem (Ref#3827)
 spam,URGENT! You've been chosen for an exclusive investment opportunity. Click here to claim now (Ref#7456)
-ham,"Maria, did you get a chance to look at the milk I sent?"
-ham,Can we reschedule our dinner to tonight?
+not_spam,"Maria, did you get a chance to look at the milk I sent?"
+not_spam,Can we reschedule our dinner to tonight?
 spam,"ALERT! You have 7 unread messages waiting, click to view. Limited spots available, act fast (Ref#3073)"
 spam,Reminder! You've been selected to receive a $5000 prize. Click here to claim now (Ref#8871)
-ham,"The the interview has been moved to tonight, see you then."
-ham,"Lily, see you at lunch, don't forget to bring the invoice."
-ham,Can we reschedule our the interview to next Monday?
+not_spam,"The the interview has been moved to tonight, see you then."
+not_spam,"Lily, see you at lunch, don't forget to bring the invoice."
+not_spam,Can we reschedule our the interview to next Monday?
 spam,URGENT! Click here to activate your free trial. Call now to redeem (Ref#6649)
 spam,URGENT! You have won a free cruise vacation. Don't miss this one-time offer (Ref#7852)
 spam,"Act Now! You have 5 unread messages waiting, click to view. Don't miss this one-time offer (Ref#7025)"
 spam,Attention! Your loan of $5000 has been pre-approved. Don't miss this one-time offer (Ref#3175)
 spam,Final Notice! Your account will be suspended unless you verify now. Call now to redeem (Ref#8799)
 spam,ALERT! You've been chosen for an exclusive investment opportunity. Click here to claim now (Ref#6718)
-ham,"Priya, running a bit late for practice, be there in 10 minutes."
+not_spam,"Priya, running a bit late for practice, be there in 10 minutes."
 spam,Act Now! You have won a free laptop. Don't miss this one-time offer (Ref#3803)
-ham,"Priya, hey, are we still on for practice this evening?"
-ham,"The lunch has been moved to tomorrow, see you then."
+not_spam,"Priya, hey, are we still on for practice this evening?"
+not_spam,"The lunch has been moved to tomorrow, see you then."
 spam,Act Now! Your loan of $10000 has been pre-approved. Call now to redeem (Ref#3730)
-ham,"Lily, happy birthday! Hope you have a great tonight."
-ham,Can we reschedule our dinner to at 3pm?
+not_spam,"Lily, happy birthday! Hope you have a great tonight."
+not_spam,Can we reschedule our dinner to at 3pm?
 spam,ALERT! Click here to activate your free trial. Visit the link below to verify (Ref#4700)
 spam,URGENT! You have won a free iphone. Login now to secure your reward (Ref#3024)
 spam,URGENT! Your refund of $10000 is ready for processing. Don't miss this one-time offer (Ref#6212)
 spam,FREE! Singles in your area want to chat with you tonight. Click here to claim now (Ref#8682)
-ham,"Nisha, let me know if in the morning works for the the call."
+not_spam,"Nisha, let me know if in the morning works for the the call."
 spam,Act Now! Click here to activate your free trial. Reply STOP to opt out or CLAIM to continue (Ref#1721)
 spam,"Important! Your subscription payment failed, update your card now. Reply STOP to opt out or CLAIM to continue (Ref#4694)"
-ham,"Priya, could you pick up the file from the store?"
+not_spam,"Priya, could you pick up the file from the store?"
 spam,FREE! You qualify for a $10000 cash reward. Reply STOP to opt out or CLAIM to continue (Ref#5617)
-ham,Could you pick up report from the store?
+not_spam,Could you pick up report from the store?
 spam,Act Now! Your loan of $900 has been pre-approved. Reply STOP to opt out or CLAIM to continue (Ref#7295)
 spam,WINNER! Claim your free gift card before it expires. Tap here before it's too late (Ref#3087)
 spam,"ALERT! Your package delivery failed, click to reschedule. Click here to claim now (Ref#9618)"
@@ -825,560 +825,560 @@ spam,Final Notice! Your account will be suspended unless you verify now. Click h
 spam,ALERT! Your refund of $900 is ready for processing. Call now to redeem (Ref#3901)
 spam,"Attention! Your subscription payment failed, update your card now. Tap here before it's too late (Ref#9311)"
 spam,"Important! Click here to activate your free trial. Limited spots available, act fast (Ref#7802)"
-ham,"Tom, could you pick up the file from the store?"
+not_spam,"Tom, could you pick up the file from the store?"
 spam,Reminder! Singles in your area want to chat with you tonight. Tap here before it's too late (Ref#6482)
-ham,"Nisha, hey, are we still on for the meeting tomorrow?"
-ham,Meeting notes from dinner are attached.
-ham,"Sam, don't forget to drop off the package on your way home."
+not_spam,"Nisha, hey, are we still on for the meeting tomorrow?"
+not_spam,Meeting notes from dinner are attached.
+not_spam,"Sam, don't forget to drop off the package on your way home."
 spam,FREE! Your account will be suspended unless you verify now. Reply STOP to opt out or CLAIM to continue (Ref#2983)
 spam,"Attention! Your subscription payment failed, update your card now. Click here to claim now (Ref#2487)"
-ham,"Nisha, loved catching up with you at lunch yesterday."
-ham,"Chris, don't forget to call the plumber on your way home."
+not_spam,"Nisha, loved catching up with you at lunch yesterday."
+not_spam,"Chris, don't forget to call the plumber on your way home."
 spam,Attention! Your account will be suspended unless you verify now. Call now to redeem (Ref#2011)
 spam,Act Now! Verify your bank details to avoid account closure. Text YES to confirm (Ref#1578)
 spam,Important! You've been selected to receive a $10000 prize. Text YES to confirm (Ref#1138)
-ham,"Maria, sorry for the delay, I'll have the milk ready by next Monday."
+not_spam,"Maria, sorry for the delay, I'll have the milk ready by next Monday."
 spam,Notice! You qualify for a $500 cash reward. Login now to secure your reward (Ref#4938)
 spam,Reminder! Click here to activate your free trial. Reply STOP to opt out or CLAIM to continue (Ref#9112)
 spam,Important! Click here to activate your free trial. Text YES to confirm (Ref#3548)
 spam,URGENT! You have won a free smartwatch. Don't miss this one-time offer (Ref#8056)
 spam,Notice! Your account will be suspended unless you verify now. Visit the link below to verify (Ref#9676)
 spam,Limited Time! Your account will be suspended unless you verify now. Tap here before it's too late (Ref#8632)
-ham,"Maria, thanks for the documents earlier, really appreciate it."
-ham,"See you at the meeting, don't forget to bring the presentation."
-ham,"Sorry for the delay, I'll have the report ready by tomorrow."
-ham,"Sam, i'll call you after the project review to discuss the milk."
-ham,"Lily, loved catching up with you at lunch yesterday."
+not_spam,"Maria, thanks for the documents earlier, really appreciate it."
+not_spam,"See you at the meeting, don't forget to bring the presentation."
+not_spam,"Sorry for the delay, I'll have the report ready by tomorrow."
+not_spam,"Sam, i'll call you after the project review to discuss the milk."
+not_spam,"Lily, loved catching up with you at lunch yesterday."
 spam,"Important! Earn $1000 a week working from home, no experience needed. Tap here before it's too late (Ref#3399)"
-ham,"Priya, thanks for the milk earlier, really appreciate it."
-ham,"Sam, i'll call you after the project review to discuss the notes."
-ham,"Jordan, could you pick up invoice from the store?"
+not_spam,"Priya, thanks for the milk earlier, really appreciate it."
+not_spam,"Sam, i'll call you after the project review to discuss the notes."
+not_spam,"Jordan, could you pick up invoice from the store?"
 spam,Attention! Your loan of $10000 has been pre-approved. Don't miss this one-time offer (Ref#5477)
-ham,Loved catching up with you at the project review yesterday.
-ham,"Priya, attached is the invoice for last month."
-ham,"Alex, sorry for the delay, I'll have the milk ready by next Monday."
+not_spam,Loved catching up with you at the project review yesterday.
+not_spam,"Priya, attached is the invoice for last month."
+not_spam,"Alex, sorry for the delay, I'll have the milk ready by next Monday."
 spam,Congratulations! Your loan of $1000 has been pre-approved. Login now to secure your reward (Ref#2752)
 spam,"Notice! You've been chosen for an exclusive investment opportunity. Limited spots available, act fast (Ref#5712)"
-ham,"See you at the call, don't forget to bring the documents."
+not_spam,"See you at the call, don't forget to bring the documents."
 spam,"Congratulations! Get 90% off all medications, no prescription needed. Don't miss this one-time offer (Ref#5751)"
-ham,"Nisha, let me know if in the morning works for the the meeting."
+not_spam,"Nisha, let me know if in the morning works for the the meeting."
 spam,"Notice! Get 90% off all medications, no prescription needed. Tap here before it's too late (Ref#8859)"
 spam,"Attention! Get 80% off all medications, no prescription needed. Don't miss this one-time offer (Ref#3523)"
-ham,"Lily, can you send me the documents before tomorrow?"
+not_spam,"Lily, can you send me the documents before tomorrow?"
 spam,"Important! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#7874)"
 spam,"ALERT! Your package delivery failed, click to reschedule. Click here to claim now (Ref#8642)"
-ham,"Sam, sorry for the delay, I'll have the the file ready by next Monday."
+not_spam,"Sam, sorry for the delay, I'll have the the file ready by next Monday."
 spam,URGENT! Your refund of $500 is ready for processing. Tap here before it's too late (Ref#4594)
-ham,Attached is the notes for last month.
+not_spam,Attached is the notes for last month.
 spam,"Congratulations! You've been chosen for an exclusive investment opportunity. Limited spots available, act fast (Ref#8688)"
 spam,Act Now! You've been selected to receive a $2500 prize. Don't miss this one-time offer (Ref#9437)
 spam,Important! Claim your free gift card before it expires. Reply STOP to opt out or CLAIM to continue (Ref#2285)
 spam,"Limited Time! Your car warranty is about to expire, renew now. Tap here before it's too late (Ref#6260)"
 spam,Important! You qualify for a $1000 cash reward. Don't miss this one-time offer (Ref#8816)
-ham,"Jordan, sorry for the delay, I'll have the milk ready by at 3pm."
-ham,Meeting notes from the meeting are attached.
-ham,"Aiden, great job on the milk today, well done."
+not_spam,"Jordan, sorry for the delay, I'll have the milk ready by at 3pm."
+not_spam,Meeting notes from the meeting are attached.
+not_spam,"Aiden, great job on the milk today, well done."
 spam,Attention! Your account will be suspended unless you verify now. Tap here before it's too late (Ref#3781)
-ham,Can we reschedule our practice to next Monday?
+not_spam,Can we reschedule our practice to next Monday?
 spam,"Final Notice! Click here to activate your free trial. Limited spots available, act fast (Ref#3755)"
 spam,"URGENT! You've unlocked a mystery gift, claim it today. Don't miss this one-time offer (Ref#9882)"
-ham,Can you send me the milk before this evening?
-ham,"Chris, hey, are we still on for lunch next Monday?"
+not_spam,Can you send me the milk before this evening?
+not_spam,"Chris, hey, are we still on for lunch next Monday?"
 spam,"FREE! You have 7 unread messages waiting, click to view. Login now to secure your reward (Ref#4562)"
-ham,I'll call you after practice to discuss the groceries.
-ham,"Jordan, the the call has been moved to at 3pm, see you then."
-ham,Let me know if tomorrow works for the practice.
+not_spam,I'll call you after practice to discuss the groceries.
+not_spam,"Jordan, the the call has been moved to at 3pm, see you then."
+not_spam,Let me know if tomorrow works for the practice.
 spam,"Reminder! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#1224)"
-ham,"Hey, are we still on for dinner at 3pm?"
-ham,"Sam, can you send me the notes before next Monday?"
+not_spam,"Hey, are we still on for dinner at 3pm?"
+not_spam,"Sam, can you send me the notes before next Monday?"
 spam,"Attention! You have 5 unread messages waiting, click to view. Click here to claim now (Ref#2641)"
 spam,"FREE! You have 5 unread messages waiting, click to view. Visit the link below to verify (Ref#8472)"
 spam,"Act Now! Get 90% off all medications, no prescription needed. Limited spots available, act fast (Ref#7991)"
-ham,"Nisha, attached is the groceries for last month."
+not_spam,"Nisha, attached is the groceries for last month."
 spam,FREE! Your account will be suspended unless you verify now. Don't miss this one-time offer (Ref#1004)
 spam,ALERT! Singles in your area want to chat with you tonight. Don't miss this one-time offer (Ref#7809)
 spam,Notice! Your account will be suspended unless you verify now. Don't miss this one-time offer (Ref#6295)
-ham,"Aiden, did you get a chance to look at the the file I sent?"
-ham,"Aiden, thanks for the presentation earlier, really appreciate it."
-ham,"Sam, let's catch up in the morning, it's been a while."
-ham,"Tom, let's catch up this evening, it's been a while."
-ham,"Running a bit late for lunch, be there in 10 minutes."
-ham,"Aiden, did you get a chance to look at the milk I sent?"
+not_spam,"Aiden, did you get a chance to look at the the file I sent?"
+not_spam,"Aiden, thanks for the presentation earlier, really appreciate it."
+not_spam,"Sam, let's catch up in the morning, it's been a while."
+not_spam,"Tom, let's catch up this evening, it's been a while."
+not_spam,"Running a bit late for lunch, be there in 10 minutes."
+not_spam,"Aiden, did you get a chance to look at the milk I sent?"
 spam,URGENT! Click here to activate your free trial. Call now to redeem (Ref#2559)
 spam,"Notice! Your account will be suspended unless you verify now. Limited spots available, act fast (Ref#3981)"
-ham,"Lily, great job on the the file today, well done."
+not_spam,"Lily, great job on the the file today, well done."
 spam,Limited Time! Click here to activate your free trial. Visit the link below to verify (Ref#6653)
 spam,Act Now! Your account will be suspended unless you verify now. Tap here before it's too late (Ref#4990)
 spam,Reminder! You qualify for a $900 cash reward. Tap here before it's too late (Ref#3072)
 spam,FREE! You have won a free iphone. Tap here before it's too late (Ref#4262)
-ham,"Nisha, sorry for the delay, I'll have the notes ready by this evening."
-ham,"Just checking in, how's the milk coming along?"
+not_spam,"Nisha, sorry for the delay, I'll have the notes ready by this evening."
+not_spam,"Just checking in, how's the milk coming along?"
 spam,"Reminder! Claim your free gift card before it expires. Limited spots available, act fast (Ref#2046)"
-ham,"The the project review has been moved to next Monday, see you then."
+not_spam,"The the project review has been moved to next Monday, see you then."
 spam,Final Notice! Verify your bank details to avoid account closure. Visit the link below to verify (Ref#5173)
 spam,Congratulations! You've been selected to receive a $500 prize. Don't miss this one-time offer (Ref#7790)
 spam,Final Notice! You've been chosen for an exclusive investment opportunity. Login now to secure your reward (Ref#1086)
-ham,"Aiden, can you send me the report before tonight?"
-ham,"Tom, happy birthday! Hope you have a great tonight."
-ham,"Just checking in, how's the groceries coming along?"
-ham,"Priya, don't forget to drop off the package on your way home."
+not_spam,"Aiden, can you send me the report before tonight?"
+not_spam,"Tom, happy birthday! Hope you have a great tonight."
+not_spam,"Just checking in, how's the groceries coming along?"
+not_spam,"Priya, don't forget to drop off the package on your way home."
 spam,"Limited Time! Verify your bank details to avoid account closure. Limited spots available, act fast (Ref#5162)"
-ham,"Priya, just checking in, how's the the file coming along?"
-ham,"Alex, can you send me the groceries before this weekend?"
+not_spam,"Priya, just checking in, how's the the file coming along?"
+not_spam,"Alex, can you send me the groceries before this weekend?"
 spam,"Final Notice! You have 12 unread messages waiting, click to view. Call now to redeem (Ref#2258)"
 spam,WINNER! You qualify for a $900 cash reward. Visit the link below to verify (Ref#2052)
 spam,Notice! Claim your free voucher before it expires. Visit the link below to verify (Ref#3286)
-ham,"See you at the call, don't forget to bring the presentation."
+not_spam,"See you at the call, don't forget to bring the presentation."
 spam,"Final Notice! Earn $1000 a week working from home, no experience needed. Tap here before it's too late (Ref#1779)"
-ham,"Maria, sorry for the delay, I'll have the documents ready by this weekend."
-ham,"Aiden, just checking in, how's the groceries coming along?"
-ham,Can you send me the presentation before this evening?
-ham,"Nisha, meeting notes from practice are attached."
-ham,Can we reschedule our the call to next Monday?
-ham,"Hey, are we still on for the meeting this evening?"
+not_spam,"Maria, sorry for the delay, I'll have the documents ready by this weekend."
+not_spam,"Aiden, just checking in, how's the groceries coming along?"
+not_spam,Can you send me the presentation before this evening?
+not_spam,"Nisha, meeting notes from practice are attached."
+not_spam,Can we reschedule our the call to next Monday?
+not_spam,"Hey, are we still on for the meeting this evening?"
 spam,"URGENT! Get 80% off all medications, no prescription needed. Limited spots available, act fast (Ref#9570)"
 spam,"Limited Time! Earn $900 a week working from home, no experience needed. Call now to redeem (Ref#1231)"
-ham,"Alex, attached is the groceries for last month."
+not_spam,"Alex, attached is the groceries for last month."
 spam,"Final Notice! Get 50% off all medications, no prescription needed. Text YES to confirm (Ref#9261)"
 spam,WINNER! Claim your free gift card before it expires. Call now to redeem (Ref#2267)
 spam,"Notice! Earn $900 a week working from home, no experience needed. Limited spots available, act fast (Ref#1158)"
-ham,"Thanks for the documents earlier, really appreciate it."
+not_spam,"Thanks for the documents earlier, really appreciate it."
 spam,Attention! Claim your free iphone before it expires. Don't miss this one-time offer (Ref#7699)
 spam,Notice! Your account will be suspended unless you verify now. Call now to redeem (Ref#3764)
 spam,Limited Time! Verify your bank details to avoid account closure. Call now to redeem (Ref#4321)
 spam,"Attention! You've unlocked a mystery gift, claim it today. Call now to redeem (Ref#9071)"
-ham,Can you send me the milk before in the morning?
+not_spam,Can you send me the milk before in the morning?
 spam,FREE! You've been chosen for an exclusive investment opportunity. Login now to secure your reward (Ref#4232)
 spam,URGENT! You've been selected to receive a $500 prize. Visit the link below to verify (Ref#3281)
-ham,"Alex, great job on the groceries today, well done."
-ham,"Aiden, running a bit late for lunch, be there in 10 minutes."
-ham,"Tom, great job on the report today, well done."
-ham,Did you get a chance to look at the presentation I sent?
-ham,"Lily, did you get a chance to look at the the file I sent?"
-ham,I'll call you after the project review to discuss the milk.
+not_spam,"Alex, great job on the groceries today, well done."
+not_spam,"Aiden, running a bit late for lunch, be there in 10 minutes."
+not_spam,"Tom, great job on the report today, well done."
+not_spam,Did you get a chance to look at the presentation I sent?
+not_spam,"Lily, did you get a chance to look at the the file I sent?"
+not_spam,I'll call you after the project review to discuss the milk.
 spam,Notice! You've been chosen for an exclusive investment opportunity. Call now to redeem (Ref#8239)
-ham,I'll call you after dinner to discuss the presentation.
+not_spam,I'll call you after dinner to discuss the presentation.
 spam,"Act Now! Your car warranty is about to expire, renew now. Click here to claim now (Ref#5553)"
 spam,"Final Notice! Your car warranty is about to expire, renew now. Limited spots available, act fast (Ref#6419)"
 spam,FREE! Singles in your area want to chat with you tonight. Tap here before it's too late (Ref#9920)
-ham,"The the project review has been moved to tomorrow, see you then."
+not_spam,"The the project review has been moved to tomorrow, see you then."
 spam,Reminder! Your account will be suspended unless you verify now. Don't miss this one-time offer (Ref#9254)
-ham,Let me know if next Monday works for the lunch.
+not_spam,Let me know if next Monday works for the lunch.
 spam,"Congratulations! Your subscription payment failed, update your card now. Reply STOP to opt out or CLAIM to continue (Ref#9582)"
-ham,"Sam, just checking in, how's the groceries coming along?"
+not_spam,"Sam, just checking in, how's the groceries coming along?"
 spam,Limited Time! You've been selected to receive a $5000 prize. Text YES to confirm (Ref#1869)
-ham,"The the interview has been moved to this evening, see you then."
-ham,Let me know if tonight works for the lunch.
+not_spam,"The the interview has been moved to this evening, see you then."
+not_spam,Let me know if tonight works for the lunch.
 spam,URGENT! You've been chosen for an exclusive investment opportunity. Call now to redeem (Ref#8698)
-ham,"Aiden, thanks for the notes earlier, really appreciate it."
-ham,"Tom, could you pick up invoice from the store?"
-ham,"Nisha, sorry for the delay, I'll have the documents ready by tonight."
+not_spam,"Aiden, thanks for the notes earlier, really appreciate it."
+not_spam,"Tom, could you pick up invoice from the store?"
+not_spam,"Nisha, sorry for the delay, I'll have the documents ready by tonight."
 spam,"Attention! Earn $10000 a week working from home, no experience needed. Login now to secure your reward (Ref#8938)"
 spam,"ALERT! Your subscription payment failed, update your card now. Limited spots available, act fast (Ref#2198)"
-ham,"Maria, hey, are we still on for dinner this evening?"
-ham,"Nisha, let me know if this evening works for the the call."
+not_spam,"Maria, hey, are we still on for dinner this evening?"
+not_spam,"Nisha, let me know if this evening works for the the call."
 spam,"WINNER! Get 70% off all medications, no prescription needed. Visit the link below to verify (Ref#2973)"
 spam,ALERT! Singles in your area want to chat with you tonight. Don't miss this one-time offer (Ref#1205)
 spam,Congratulations! Your loan of $900 has been pre-approved. Login now to secure your reward (Ref#2211)
 spam,"FREE! Your package delivery failed, click to reschedule. Call now to redeem (Ref#8584)"
-ham,"Maria, can we reschedule our practice to this weekend?"
-ham,I'll call you after lunch to discuss the milk.
-ham,"Lily, sorry for the delay, I'll have the documents ready by at 3pm."
+not_spam,"Maria, can we reschedule our practice to this weekend?"
+not_spam,I'll call you after lunch to discuss the milk.
+not_spam,"Lily, sorry for the delay, I'll have the documents ready by at 3pm."
 spam,ALERT! You have won a free laptop. Reply STOP to opt out or CLAIM to continue (Ref#5336)
-ham,"Sorry for the delay, I'll have the the file ready by this evening."
+not_spam,"Sorry for the delay, I'll have the the file ready by this evening."
 spam,FREE! You've been chosen for an exclusive investment opportunity. Call now to redeem (Ref#5362)
-ham,Can you send me the notes before tomorrow?
-ham,"Sorry for the delay, I'll have the the file ready by tonight."
-ham,Can we reschedule our the interview to at 3pm?
-ham,"Priya, the the project review has been moved to tonight, see you then."
+not_spam,Can you send me the notes before tomorrow?
+not_spam,"Sorry for the delay, I'll have the the file ready by tonight."
+not_spam,Can we reschedule our the interview to at 3pm?
+not_spam,"Priya, the the project review has been moved to tonight, see you then."
 spam,"WINNER! Get 90% off all medications, no prescription needed. Call now to redeem (Ref#4900)"
-ham,"Maria, see you at the interview, don't forget to bring the documents."
-ham,"Alex, sorry for the delay, I'll have the milk ready by tonight."
+not_spam,"Maria, see you at the interview, don't forget to bring the documents."
+not_spam,"Alex, sorry for the delay, I'll have the milk ready by tonight."
 spam,FREE! Claim your free iphone before it expires. Tap here before it's too late (Ref#4793)
 spam,Attention! Your account will be suspended unless you verify now. Call now to redeem (Ref#5458)
 spam,Important! Your loan of $900 has been pre-approved. Reply STOP to opt out or CLAIM to continue (Ref#8469)
-ham,"See you at practice, don't forget to bring the invoice."
-ham,"Sorry for the delay, I'll have the milk ready by next Monday."
-ham,"Lily, can we reschedule our dinner to next Monday?"
+not_spam,"See you at practice, don't forget to bring the invoice."
+not_spam,"Sorry for the delay, I'll have the milk ready by next Monday."
+not_spam,"Lily, can we reschedule our dinner to next Monday?"
 spam,Final Notice! Click here to activate your free trial. Call now to redeem (Ref#8705)
 spam,"Important! You have 3 unread messages waiting, click to view. Login now to secure your reward (Ref#6123)"
 spam,Notice! Your account will be suspended unless you verify now. Don't miss this one-time offer (Ref#6434)
 spam,"URGENT! You have 12 unread messages waiting, click to view. Limited spots available, act fast (Ref#8848)"
 spam,URGENT! Click here to activate your free trial. Don't miss this one-time offer (Ref#6521)
 spam,"ALERT! You have 7 unread messages waiting, click to view. Visit the link below to verify (Ref#5944)"
-ham,"Lily, the the meeting has been moved to at 3pm, see you then."
+not_spam,"Lily, the the meeting has been moved to at 3pm, see you then."
 spam,"Limited Time! Get 90% off all medications, no prescription needed. Click here to claim now (Ref#6185)"
 spam,URGENT! You've been chosen for an exclusive investment opportunity. Login now to secure your reward (Ref#1849)
 spam,Important! Singles in your area want to chat with you tonight. Login now to secure your reward (Ref#5169)
-ham,"Aiden, just checking in, how's the invoice coming along?"
-ham,"Sam, great job on the documents today, well done."
+not_spam,"Aiden, just checking in, how's the invoice coming along?"
+not_spam,"Sam, great job on the documents today, well done."
 spam,"ALERT! You have 7 unread messages waiting, click to view. Limited spots available, act fast (Ref#5806)"
-ham,"See you at the project review, don't forget to bring the documents."
-ham,"Priya, can we reschedule our lunch to this weekend?"
-ham,"Priya, sorry for the delay, I'll have the invoice ready by tomorrow."
-ham,"Nisha, see you at lunch, don't forget to bring the the file."
+not_spam,"See you at the project review, don't forget to bring the documents."
+not_spam,"Priya, can we reschedule our lunch to this weekend?"
+not_spam,"Priya, sorry for the delay, I'll have the invoice ready by tomorrow."
+not_spam,"Nisha, see you at lunch, don't forget to bring the the file."
 spam,Limited Time! Click here to activate your free trial. Text YES to confirm (Ref#9129)
 spam,FREE! Singles in your area want to chat with you tonight. Click here to claim now (Ref#9098)
 spam,URGENT! Verify your bank details to avoid account closure. Visit the link below to verify (Ref#6583)
 spam,URGENT! You've been selected to receive a $10000 prize. Visit the link below to verify (Ref#7025)
-ham,"Lily, the the project review has been moved to in the morning, see you then."
+not_spam,"Lily, the the project review has been moved to in the morning, see you then."
 spam,"FREE! Click here to activate your free trial. Limited spots available, act fast (Ref#4639)"
-ham,"See you at lunch, don't forget to bring the invoice."
+not_spam,"See you at lunch, don't forget to bring the invoice."
 spam,"Attention! Your refund of $500 is ready for processing. Limited spots available, act fast (Ref#1534)"
-ham,"Lily, could you pick up presentation from the store?"
+not_spam,"Lily, could you pick up presentation from the store?"
 spam,Act Now! You have won a free cruise vacation. Visit the link below to verify (Ref#8643)
-ham,I'll call you after lunch to discuss the notes.
-ham,"Priya, let's catch up this evening, it's been a while."
+not_spam,I'll call you after lunch to discuss the notes.
+not_spam,"Priya, let's catch up this evening, it's been a while."
 spam,Notice! Singles in your area want to chat with you tonight. Visit the link below to verify (Ref#4000)
 spam,"Notice! Your package delivery failed, click to reschedule. Login now to secure your reward (Ref#1233)"
 spam,Attention! Your refund of $500 is ready for processing. Don't miss this one-time offer (Ref#1008)
-ham,"Jordan, hey, are we still on for the interview this evening?"
-ham,"Jordan, sorry for the delay, I'll have the documents ready by in the morning."
+not_spam,"Jordan, hey, are we still on for the interview this evening?"
+not_spam,"Jordan, sorry for the delay, I'll have the documents ready by in the morning."
 spam,Congratulations! You qualify for a $2500 cash reward. Tap here before it's too late (Ref#1132)
 spam,Reminder! Claim your free voucher before it expires. Login now to secure your reward (Ref#2285)
 spam,"Limited Time! Click here to activate your free trial. Limited spots available, act fast (Ref#4602)"
-ham,"Lily, see you at lunch, don't forget to bring the notes."
+not_spam,"Lily, see you at lunch, don't forget to bring the notes."
 spam,"Congratulations! Earn $900 a week working from home, no experience needed. Visit the link below to verify (Ref#4084)"
 spam,"ALERT! Earn $5000 a week working from home, no experience needed. Don't miss this one-time offer (Ref#2410)"
 spam,URGENT! Verify your bank details to avoid account closure. Click here to claim now (Ref#5155)
 spam,ALERT! Click here to activate your free trial. Reply STOP to opt out or CLAIM to continue (Ref#2225)
-ham,Let me know if this weekend works for the the interview.
+not_spam,Let me know if this weekend works for the the interview.
 spam,Important! You have won a free laptop. Call now to redeem (Ref#6500)
 spam,URGENT! Singles in your area want to chat with you tonight. Visit the link below to verify (Ref#5877)
 spam,"Attention! You've been chosen for an exclusive investment opportunity. Limited spots available, act fast (Ref#1352)"
 spam,Limited Time! You have won a free gift card. Don't miss this one-time offer (Ref#1034)
 spam,Notice! You qualify for a $10000 cash reward. Tap here before it's too late (Ref#9461)
-ham,"Chris, can we reschedule our the meeting to tomorrow?"
-ham,"Tom, running a bit late for the meeting, be there in 10 minutes."
+not_spam,"Chris, can we reschedule our the meeting to tomorrow?"
+not_spam,"Tom, running a bit late for the meeting, be there in 10 minutes."
 spam,URGENT! You qualify for a $500 cash reward. Click here to claim now (Ref#8978)
-ham,"Hey, are we still on for the call this weekend?"
-ham,"Chris, attached is the groceries for last month."
-ham,"Alex, sorry for the delay, I'll have the the file ready by tonight."
-ham,"Priya, hey, are we still on for dinner in the morning?"
-ham,Attached is the documents for last month.
-ham,"Maria, thanks for the notes earlier, really appreciate it."
-ham,"Great job on the presentation today, well done."
+not_spam,"Hey, are we still on for the call this weekend?"
+not_spam,"Chris, attached is the groceries for last month."
+not_spam,"Alex, sorry for the delay, I'll have the the file ready by tonight."
+not_spam,"Priya, hey, are we still on for dinner in the morning?"
+not_spam,Attached is the documents for last month.
+not_spam,"Maria, thanks for the notes earlier, really appreciate it."
+not_spam,"Great job on the presentation today, well done."
 spam,Notice! Claim your free smartwatch before it expires. Don't miss this one-time offer (Ref#6428)
 spam,"ALERT! Click here to activate your free trial. Limited spots available, act fast (Ref#6528)"
 spam,"Final Notice! You have 3 unread messages waiting, click to view. Login now to secure your reward (Ref#7252)"
-ham,"See you at the interview, don't forget to bring the documents."
-ham,"See you at lunch, don't forget to bring the groceries."
+not_spam,"See you at the interview, don't forget to bring the documents."
+not_spam,"See you at lunch, don't forget to bring the groceries."
 spam,"ALERT! You've unlocked a mystery gift, claim it today. Call now to redeem (Ref#4569)"
-ham,"See you at lunch, don't forget to bring the notes."
-ham,Did you get a chance to look at the notes I sent?
+not_spam,"See you at lunch, don't forget to bring the notes."
+not_spam,Did you get a chance to look at the notes I sent?
 spam,"Attention! Get 50% off all medications, no prescription needed. Limited spots available, act fast (Ref#8091)"
 spam,Congratulations! Singles in your area want to chat with you tonight. Call now to redeem (Ref#5825)
 spam,"Act Now! You've unlocked a mystery gift, claim it today. Login now to secure your reward (Ref#9808)"
 spam,"Congratulations! Your package delivery failed, click to reschedule. Reply STOP to opt out or CLAIM to continue (Ref#6143)"
-ham,"Tom, could you pick up presentation from the store?"
+not_spam,"Tom, could you pick up presentation from the store?"
 spam,Act Now! Click here to activate your free trial. Login now to secure your reward (Ref#9294)
 spam,"Reminder! Your package delivery failed, click to reschedule. Text YES to confirm (Ref#4065)"
-ham,I'll call you after the project review to discuss the presentation.
-ham,"Priya, loved catching up with you at the meeting yesterday."
+not_spam,I'll call you after the project review to discuss the presentation.
+not_spam,"Priya, loved catching up with you at the meeting yesterday."
 spam,ALERT! You've been chosen for an exclusive investment opportunity. Don't miss this one-time offer (Ref#1979)
-ham,"Lily, can we reschedule our the interview to in the morning?"
-ham,"Sam, can we reschedule our the call to at 3pm?"
+not_spam,"Lily, can we reschedule our the interview to in the morning?"
+not_spam,"Sam, can we reschedule our the call to at 3pm?"
 spam,"WINNER! Your subscription payment failed, update your card now. Text YES to confirm (Ref#9557)"
 spam,"Act Now! You've unlocked a mystery gift, claim it today. Login now to secure your reward (Ref#7560)"
 spam,WINNER! You've been selected to receive a $900 prize. Tap here before it's too late (Ref#1258)
 spam,WINNER! You've been selected to receive a $1000 prize. Visit the link below to verify (Ref#8624)
 spam,Act Now! Verify your bank details to avoid account closure. Visit the link below to verify (Ref#8319)
-ham,"Priya, just checking in, how's the notes coming along?"
+not_spam,"Priya, just checking in, how's the notes coming along?"
 spam,Notice! You have won a free cruise vacation. Visit the link below to verify (Ref#7486)
-ham,"Alex, see you at the interview, don't forget to bring the groceries."
-ham,"Sam, just checking in, how's the milk coming along?"
-ham,"Hey, are we still on for the meeting next Monday?"
-ham,"Aiden, great job on the notes today, well done."
+not_spam,"Alex, see you at the interview, don't forget to bring the groceries."
+not_spam,"Sam, just checking in, how's the milk coming along?"
+not_spam,"Hey, are we still on for the meeting next Monday?"
+not_spam,"Aiden, great job on the notes today, well done."
 spam,"ALERT! Earn $5000 a week working from home, no experience needed. Click here to claim now (Ref#9741)"
-ham,"Alex, let's catch up this weekend, it's been a while."
+not_spam,"Alex, let's catch up this weekend, it's been a while."
 spam,"FREE! Get 80% off all medications, no prescription needed. Click here to claim now (Ref#4311)"
-ham,I'll call you after the meeting to discuss the notes.
+not_spam,I'll call you after the meeting to discuss the notes.
 spam,"Important! Your subscription payment failed, update your card now. Don't miss this one-time offer (Ref#9942)"
 spam,Act Now! Verify your bank details to avoid account closure. Call now to redeem (Ref#9095)
-ham,I'll call you after the project review to discuss the notes.
-ham,"Hey, are we still on for the interview at 3pm?"
-ham,"Priya, running a bit late for dinner, be there in 10 minutes."
-ham,"Priya, the practice has been moved to tonight, see you then."
-ham,"Lily, meeting notes from practice are attached."
+not_spam,I'll call you after the project review to discuss the notes.
+not_spam,"Hey, are we still on for the interview at 3pm?"
+not_spam,"Priya, running a bit late for dinner, be there in 10 minutes."
+not_spam,"Priya, the practice has been moved to tonight, see you then."
+not_spam,"Lily, meeting notes from practice are attached."
 spam,"URGENT! You've been selected to receive a $2500 prize. Limited spots available, act fast (Ref#2039)"
-ham,"Chris, can we reschedule our the project review to this evening?"
+not_spam,"Chris, can we reschedule our the project review to this evening?"
 spam,FREE! Singles in your area want to chat with you tonight. Click here to claim now (Ref#2633)
-ham,"Sam, can we reschedule our lunch to this weekend?"
+not_spam,"Sam, can we reschedule our lunch to this weekend?"
 spam,"URGENT! Get 80% off all medications, no prescription needed. Tap here before it's too late (Ref#6638)"
-ham,"Tom, meeting notes from the project review are attached."
-ham,Could you pick up groceries from the store?
-ham,"Sam, running a bit late for the project review, be there in 10 minutes."
-ham,"Aiden, meeting notes from the interview are attached."
-ham,"Aiden, attached is the documents for last month."
+not_spam,"Tom, meeting notes from the project review are attached."
+not_spam,Could you pick up groceries from the store?
+not_spam,"Sam, running a bit late for the project review, be there in 10 minutes."
+not_spam,"Aiden, meeting notes from the interview are attached."
+not_spam,"Aiden, attached is the documents for last month."
 spam,WINNER! You qualify for a $900 cash reward. Visit the link below to verify (Ref#4783)
 spam,"Attention! Your car warranty is about to expire, renew now. Visit the link below to verify (Ref#2545)"
-ham,"Aiden, loved catching up with you at lunch yesterday."
+not_spam,"Aiden, loved catching up with you at lunch yesterday."
 spam,URGENT! Your account will be suspended unless you verify now. Don't miss this one-time offer (Ref#7487)
-ham,"Priya, attached is the presentation for last month."
-ham,"Priya, let me know if this evening works for the the interview."
+not_spam,"Priya, attached is the presentation for last month."
+not_spam,"Priya, let me know if this evening works for the the interview."
 spam,Attention! You've been selected to receive a $5000 prize. Login now to secure your reward (Ref#9948)
 spam,"ALERT! You've unlocked a mystery gift, claim it today. Click here to claim now (Ref#7313)"
-ham,Happy birthday! Hope you have a great this weekend.
+not_spam,Happy birthday! Hope you have a great this weekend.
 spam,Important! Your refund of $1000 is ready for processing. Tap here before it's too late (Ref#8412)
-ham,Can we reschedule our dinner to this evening?
+not_spam,Can we reschedule our dinner to this evening?
 spam,Notice! You've been selected to receive a $500 prize. Text YES to confirm (Ref#9486)
 spam,Final Notice! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#3425)
-ham,"Maria, the the call has been moved to tomorrow, see you then."
-ham,"Thanks for the invoice earlier, really appreciate it."
+not_spam,"Maria, the the call has been moved to tomorrow, see you then."
+not_spam,"Thanks for the invoice earlier, really appreciate it."
 spam,Final Notice! You've been selected to receive a $900 prize. Call now to redeem (Ref#4471)
 spam,"ALERT! You've unlocked a mystery gift, claim it today. Click here to claim now (Ref#2889)"
 spam,"Act Now! Your subscription payment failed, update your card now. Tap here before it's too late (Ref#3258)"
-ham,"Jordan, don't forget to pick up milk on your way home."
+not_spam,"Jordan, don't forget to pick up milk on your way home."
 spam,Reminder! Verify your bank details to avoid account closure. Tap here before it's too late (Ref#8006)
 spam,"Notice! Your package delivery failed, click to reschedule. Login now to secure your reward (Ref#9548)"
 spam,"Act Now! Earn $2500 a week working from home, no experience needed. Visit the link below to verify (Ref#3101)"
-ham,"Nisha, let me know if in the morning works for the practice."
+not_spam,"Nisha, let me know if in the morning works for the practice."
 spam,"Notice! Your package delivery failed, click to reschedule. Text YES to confirm (Ref#5253)"
-ham,"Priya, can you send me the report before next Monday?"
+not_spam,"Priya, can you send me the report before next Monday?"
 spam,"URGENT! Your subscription payment failed, update your card now. Don't miss this one-time offer (Ref#8993)"
 spam,ALERT! Your refund of $500 is ready for processing. Login now to secure your reward (Ref#4068)
-ham,"Maria, attached is the milk for last month."
-ham,"Tom, hey, are we still on for the call tomorrow?"
-ham,Can you send me the notes before at 3pm?
-ham,"See you at practice, don't forget to bring the the file."
-ham,"Nisha, loved catching up with you at practice yesterday."
-ham,Don't forget to grab some coffee on your way home.
+not_spam,"Maria, attached is the milk for last month."
+not_spam,"Tom, hey, are we still on for the call tomorrow?"
+not_spam,Can you send me the notes before at 3pm?
+not_spam,"See you at practice, don't forget to bring the the file."
+not_spam,"Nisha, loved catching up with you at practice yesterday."
+not_spam,Don't forget to grab some coffee on your way home.
 spam,"WINNER! You've unlocked a mystery gift, claim it today. Don't miss this one-time offer (Ref#2959)"
 spam,ALERT! You've been selected to receive a $900 prize. Visit the link below to verify (Ref#4350)
-ham,"Sam, running a bit late for the call, be there in 10 minutes."
-ham,"Sorry for the delay, I'll have the the file ready by in the morning."
+not_spam,"Sam, running a bit late for the call, be there in 10 minutes."
+not_spam,"Sorry for the delay, I'll have the the file ready by in the morning."
 spam,"WINNER! You have 5 unread messages waiting, click to view. Click here to claim now (Ref#4315)"
-ham,"Maria, hey, are we still on for the meeting next Monday?"
-ham,Can you send me the presentation before at 3pm?
-ham,Did you get a chance to look at the the file I sent?
-ham,I'll call you after dinner to discuss the documents.
-ham,"Tom, hey, are we still on for the project review at 3pm?"
+not_spam,"Maria, hey, are we still on for the meeting next Monday?"
+not_spam,Can you send me the presentation before at 3pm?
+not_spam,Did you get a chance to look at the the file I sent?
+not_spam,I'll call you after dinner to discuss the documents.
+not_spam,"Tom, hey, are we still on for the project review at 3pm?"
 spam,"ALERT! You qualify for a $2500 cash reward. Limited spots available, act fast (Ref#9683)"
 spam,"Act Now! You have 12 unread messages waiting, click to view. Tap here before it's too late (Ref#2406)"
 spam,"Notice! Your car warranty is about to expire, renew now. Login now to secure your reward (Ref#3194)"
 spam,"Act Now! Get 50% off all medications, no prescription needed. Limited spots available, act fast (Ref#5371)"
 spam,"Reminder! You've been selected to receive a $10000 prize. Limited spots available, act fast (Ref#1693)"
-ham,"Running a bit late for practice, be there in 10 minutes."
-ham,"Aiden, happy birthday! Hope you have a great next Monday."
+not_spam,"Running a bit late for practice, be there in 10 minutes."
+not_spam,"Aiden, happy birthday! Hope you have a great next Monday."
 spam,"Important! Your car warranty is about to expire, renew now. Visit the link below to verify (Ref#2845)"
 spam,"WINNER! Get 90% off all medications, no prescription needed. Don't miss this one-time offer (Ref#2729)"
 spam,"WINNER! You have 12 unread messages waiting, click to view. Click here to claim now (Ref#4263)"
 spam,"Attention! You have 7 unread messages waiting, click to view. Call now to redeem (Ref#7322)"
 spam,Reminder! You have won a free voucher. Login now to secure your reward (Ref#6559)
-ham,"The the project review has been moved to this weekend, see you then."
-ham,"Chris, happy birthday! Hope you have a great at 3pm."
+not_spam,"The the project review has been moved to this weekend, see you then."
+not_spam,"Chris, happy birthday! Hope you have a great at 3pm."
 spam,URGENT! You have won a free tv. Call now to redeem (Ref#9032)
-ham,"Lily, i'll call you after the call to discuss the invoice."
-ham,"Jordan, see you at the project review, don't forget to bring the groceries."
-ham,"Tom, can we reschedule our dinner to tomorrow?"
-ham,"Great job on the the file today, well done."
+not_spam,"Lily, i'll call you after the call to discuss the invoice."
+not_spam,"Jordan, see you at the project review, don't forget to bring the groceries."
+not_spam,"Tom, can we reschedule our dinner to tomorrow?"
+not_spam,"Great job on the the file today, well done."
 spam,Congratulations! Your refund of $2500 is ready for processing. Reply STOP to opt out or CLAIM to continue (Ref#5111)
 spam,Act Now! Claim your free tv before it expires. Login now to secure your reward (Ref#1745)
 spam,"ALERT! Your subscription payment failed, update your card now. Reply STOP to opt out or CLAIM to continue (Ref#1847)"
 spam,"Attention! Your package delivery failed, click to reschedule. Login now to secure your reward (Ref#6543)"
-ham,"Sam, can you send me the report before tonight?"
+not_spam,"Sam, can you send me the report before tonight?"
 spam,Congratulations! Verify your bank details to avoid account closure. Text YES to confirm (Ref#1866)
 spam,"Attention! You've been selected to receive a $1000 prize. Limited spots available, act fast (Ref#2259)"
 spam,"Limited Time! Singles in your area want to chat with you tonight. Limited spots available, act fast (Ref#9830)"
 spam,Congratulations! You have won a free iphone. Text YES to confirm (Ref#9436)
 spam,"Act Now! Your package delivery failed, click to reschedule. Limited spots available, act fast (Ref#7850)"
-ham,"Sam, thanks for the milk earlier, really appreciate it."
-ham,"Priya, did you get a chance to look at the presentation I sent?"
+not_spam,"Sam, thanks for the milk earlier, really appreciate it."
+not_spam,"Priya, did you get a chance to look at the presentation I sent?"
 spam,"Limited Time! Your car warranty is about to expire, renew now. Text YES to confirm (Ref#6309)"
 spam,Reminder! You qualify for a $5000 cash reward. Call now to redeem (Ref#9383)
 spam,"Attention! Your loan of $2500 has been pre-approved. Limited spots available, act fast (Ref#6797)"
 spam,URGENT! Your refund of $1000 is ready for processing. Call now to redeem (Ref#6595)
-ham,"Tom, did you get a chance to look at the groceries I sent?"
-ham,"Tom, attached is the groceries for last month."
-ham,"Maria, let's catch up in the morning, it's been a while."
+not_spam,"Tom, did you get a chance to look at the groceries I sent?"
+not_spam,"Tom, attached is the groceries for last month."
+not_spam,"Maria, let's catch up in the morning, it's been a while."
 spam,"ALERT! You've unlocked a mystery gift, claim it today. Visit the link below to verify (Ref#8278)"
 spam,"Final Notice! Your car warranty is about to expire, renew now. Text YES to confirm (Ref#9835)"
-ham,"Thanks for the presentation earlier, really appreciate it."
-ham,"Nisha, can we reschedule our the meeting to this weekend?"
+not_spam,"Thanks for the presentation earlier, really appreciate it."
+not_spam,"Nisha, can we reschedule our the meeting to this weekend?"
 spam,Final Notice! Singles in your area want to chat with you tonight. Reply STOP to opt out or CLAIM to continue (Ref#7523)
-ham,Can we reschedule our the project review to in the morning?
-ham,"Maria, hey, are we still on for lunch this evening?"
-ham,"Aiden, can we reschedule our the meeting to this weekend?"
-ham,"Priya, happy birthday! Hope you have a great this evening."
+not_spam,Can we reschedule our the project review to in the morning?
+not_spam,"Maria, hey, are we still on for lunch this evening?"
+not_spam,"Aiden, can we reschedule our the meeting to this weekend?"
+not_spam,"Priya, happy birthday! Hope you have a great this evening."
 spam,"Limited Time! Your car warranty is about to expire, renew now. Don't miss this one-time offer (Ref#9344)"
-ham,"Aiden, meeting notes from the project review are attached."
+not_spam,"Aiden, meeting notes from the project review are attached."
 spam,Final Notice! Your loan of $10000 has been pre-approved. Tap here before it's too late (Ref#7161)
 spam,"Congratulations! Earn $1000 a week working from home, no experience needed. Don't miss this one-time offer (Ref#8055)"
-ham,"Tom, could you pick up groceries from the store?"
-ham,"Alex, don't forget to pick up milk on your way home."
-ham,Attached is the invoice for last month.
+not_spam,"Tom, could you pick up groceries from the store?"
+not_spam,"Alex, don't forget to pick up milk on your way home."
+not_spam,Attached is the invoice for last month.
 spam,"Act Now! Your subscription payment failed, update your card now. Login now to secure your reward (Ref#6759)"
-ham,"Sam, the the interview has been moved to this weekend, see you then."
+not_spam,"Sam, the the interview has been moved to this weekend, see you then."
 spam,ALERT! Click here to activate your free trial. Tap here before it's too late (Ref#5478)
-ham,"Lily, the the interview has been moved to this weekend, see you then."
+not_spam,"Lily, the the interview has been moved to this weekend, see you then."
 spam,"FREE! Your car warranty is about to expire, renew now. Click here to claim now (Ref#2524)"
-ham,"Hey, are we still on for practice tomorrow?"
+not_spam,"Hey, are we still on for practice tomorrow?"
 spam,WINNER! You qualify for a $500 cash reward. Reply STOP to opt out or CLAIM to continue (Ref#8396)
-ham,"See you at dinner, don't forget to bring the invoice."
+not_spam,"See you at dinner, don't forget to bring the invoice."
 spam,Attention! You've been chosen for an exclusive investment opportunity. Reply STOP to opt out or CLAIM to continue (Ref#6974)
 spam,"Important! Earn $500 a week working from home, no experience needed. Tap here before it's too late (Ref#1791)"
 spam,Reminder! Verify your bank details to avoid account closure. Click here to claim now (Ref#5336)
 spam,"WINNER! Your subscription payment failed, update your card now. Reply STOP to opt out or CLAIM to continue (Ref#4868)"
-ham,"See you at practice, don't forget to bring the presentation."
-ham,"Priya, i'll call you after practice to discuss the the file."
-ham,"Chris, the the meeting has been moved to this weekend, see you then."
+not_spam,"See you at practice, don't forget to bring the presentation."
+not_spam,"Priya, i'll call you after practice to discuss the the file."
+not_spam,"Chris, the the meeting has been moved to this weekend, see you then."
 spam,Limited Time! Click here to activate your free trial. Text YES to confirm (Ref#6799)
-ham,"Let's catch up at 3pm, it's been a while."
-ham,Can you send me the the file before next Monday?
+not_spam,"Let's catch up at 3pm, it's been a while."
+not_spam,Can you send me the the file before next Monday?
 spam,Congratulations! Your account will be suspended unless you verify now. Click here to claim now (Ref#8934)
 spam,"Congratulations! You have 7 unread messages waiting, click to view. Tap here before it's too late (Ref#2213)"
 spam,"Final Notice! Get 70% off all medications, no prescription needed. Reply STOP to opt out or CLAIM to continue (Ref#2523)"
-ham,"Sam, sorry for the delay, I'll have the notes ready by tomorrow."
+not_spam,"Sam, sorry for the delay, I'll have the notes ready by tomorrow."
 spam,ALERT! Your refund of $1000 is ready for processing. Click here to claim now (Ref#6266)
-ham,"The dinner has been moved to this weekend, see you then."
+not_spam,"The dinner has been moved to this weekend, see you then."
 spam,Reminder! You've been selected to receive a $900 prize. Click here to claim now (Ref#6085)
 spam,"ALERT! You have won a free voucher. Limited spots available, act fast (Ref#9029)"
-ham,"Priya, let me know if this weekend works for the the meeting."
-ham,Let me know if next Monday works for the dinner.
+not_spam,"Priya, let me know if this weekend works for the the meeting."
+not_spam,Let me know if next Monday works for the dinner.
 spam,Notice! You've been selected to receive a $10000 prize. Don't miss this one-time offer (Ref#3414)
 spam,"ALERT! Your car warranty is about to expire, renew now. Visit the link below to verify (Ref#4524)"
 spam,ALERT! Your refund of $2500 is ready for processing. Login now to secure your reward (Ref#3704)
 spam,WINNER! Your refund of $1000 is ready for processing. Visit the link below to verify (Ref#6722)
 spam,"ALERT! You have 5 unread messages waiting, click to view. Click here to claim now (Ref#3253)"
-ham,"Aiden, can you send me the documents before this weekend?"
+not_spam,"Aiden, can you send me the documents before this weekend?"
 spam,Notice! Click here to activate your free trial. Call now to redeem (Ref#3317)
-ham,"Nisha, see you at the meeting, don't forget to bring the the file."
-ham,"Alex, running a bit late for the interview, be there in 10 minutes."
+not_spam,"Nisha, see you at the meeting, don't forget to bring the the file."
+not_spam,"Alex, running a bit late for the interview, be there in 10 minutes."
 spam,Final Notice! You have won a free tv. Text YES to confirm (Ref#5179)
-ham,"Hey, are we still on for practice this weekend?"
+not_spam,"Hey, are we still on for practice this weekend?"
 spam,"WINNER! You have 7 unread messages waiting, click to view. Text YES to confirm (Ref#3281)"
 spam,Reminder! You have won a free voucher. Don't miss this one-time offer (Ref#4839)
-ham,"See you at dinner, don't forget to bring the milk."
+not_spam,"See you at dinner, don't forget to bring the milk."
 spam,Congratulations! You have won a free gift card. Reply STOP to opt out or CLAIM to continue (Ref#3960)
 spam,ALERT! Claim your free cruise vacation before it expires. Tap here before it's too late (Ref#6476)
 spam,"FREE! Your car warranty is about to expire, renew now. Call now to redeem (Ref#9655)"
-ham,"Lily, the dinner has been moved to tomorrow, see you then."
+not_spam,"Lily, the dinner has been moved to tomorrow, see you then."
 spam,"Notice! Your car warranty is about to expire, renew now. Login now to secure your reward (Ref#9372)"
 spam,Reminder! You've been chosen for an exclusive investment opportunity. Tap here before it's too late (Ref#6690)
 spam,WINNER! You've been chosen for an exclusive investment opportunity. Click here to claim now (Ref#4675)
 spam,FREE! You've been selected to receive a $5000 prize. Visit the link below to verify (Ref#3137)
-ham,"Alex, sorry for the delay, I'll have the the file ready by at 3pm."
+not_spam,"Alex, sorry for the delay, I'll have the the file ready by at 3pm."
 spam,Congratulations! You've been selected to receive a $2500 prize. Login now to secure your reward (Ref#8759)
 spam,"Reminder! Your car warranty is about to expire, renew now. Call now to redeem (Ref#3963)"
 spam,"ALERT! Your car warranty is about to expire, renew now. Call now to redeem (Ref#3393)"
-ham,"Maria, let's catch up this evening, it's been a while."
-ham,Let me know if tomorrow works for the the project review.
+not_spam,"Maria, let's catch up this evening, it's been a while."
+not_spam,Let me know if tomorrow works for the the project review.
 spam,Act Now! Your loan of $2500 has been pre-approved. Visit the link below to verify (Ref#5861)
 spam,URGENT! You've been chosen for an exclusive investment opportunity. Don't miss this one-time offer (Ref#1422)
-ham,"Chris, sorry for the delay, I'll have the groceries ready by this evening."
-ham,Meeting notes from the interview are attached.
+not_spam,"Chris, sorry for the delay, I'll have the groceries ready by this evening."
+not_spam,Meeting notes from the interview are attached.
 spam,"Act Now! You qualify for a $2500 cash reward. Limited spots available, act fast (Ref#3664)"
 spam,"Congratulations! Your subscription payment failed, update your card now. Tap here before it's too late (Ref#3234)"
-ham,Can we reschedule our the call to at 3pm?
-ham,"The the call has been moved to next Monday, see you then."
+not_spam,Can we reschedule our the call to at 3pm?
+not_spam,"The the call has been moved to next Monday, see you then."
 spam,Important! Click here to activate your free trial. Text YES to confirm (Ref#8219)
-ham,"Chris, don't forget to grab some coffee on your way home."
-ham,Could you pick up milk from the store?
+not_spam,"Chris, don't forget to grab some coffee on your way home."
+not_spam,Could you pick up milk from the store?
 spam,"Reminder! Get 80% off all medications, no prescription needed. Visit the link below to verify (Ref#7292)"
 spam,"Notice! Your package delivery failed, click to reschedule. Click here to claim now (Ref#4232)"
 spam,Notice! Click here to activate your free trial. Visit the link below to verify (Ref#7597)
 spam,Notice! Click here to activate your free trial. Tap here before it's too late (Ref#4616)
-ham,"Thanks for the report earlier, really appreciate it."
+not_spam,"Thanks for the report earlier, really appreciate it."
 spam,"FREE! Earn $1000 a week working from home, no experience needed. Text YES to confirm (Ref#8066)"
-ham,"Nisha, see you at the meeting, don't forget to bring the notes."
-ham,Can you send me the report before tomorrow?
+not_spam,"Nisha, see you at the meeting, don't forget to bring the notes."
+not_spam,Can you send me the report before tomorrow?
 spam,"Act Now! You have 3 unread messages waiting, click to view. Click here to claim now (Ref#2117)"
-ham,Loved catching up with you at the interview yesterday.
+not_spam,Loved catching up with you at the interview yesterday.
 spam,Notice! You qualify for a $10000 cash reward. Text YES to confirm (Ref#6277)
-ham,"Tom, can we reschedule our the project review to tonight?"
-ham,"Aiden, sorry for the delay, I'll have the invoice ready by in the morning."
-ham,"Tom, attached is the report for last month."
-ham,"Running a bit late for the interview, be there in 10 minutes."
-ham,"Nisha, great job on the milk today, well done."
+not_spam,"Tom, can we reschedule our the project review to tonight?"
+not_spam,"Aiden, sorry for the delay, I'll have the invoice ready by in the morning."
+not_spam,"Tom, attached is the report for last month."
+not_spam,"Running a bit late for the interview, be there in 10 minutes."
+not_spam,"Nisha, great job on the milk today, well done."
 spam,"Notice! You've unlocked a mystery gift, claim it today. Don't miss this one-time offer (Ref#2615)"
-ham,"Tom, loved catching up with you at dinner yesterday."
+not_spam,"Tom, loved catching up with you at dinner yesterday."
 spam,FREE! You have won a free gift card. Reply STOP to opt out or CLAIM to continue (Ref#1599)
-ham,"Alex, great job on the report today, well done."
+not_spam,"Alex, great job on the report today, well done."
 spam,"ALERT! Your car warranty is about to expire, renew now. Visit the link below to verify (Ref#7475)"
-ham,"Tom, meeting notes from dinner are attached."
+not_spam,"Tom, meeting notes from dinner are attached."
 spam,WINNER! You qualify for a $900 cash reward. Call now to redeem (Ref#7464)
-ham,Did you get a chance to look at the groceries I sent?
+not_spam,Did you get a chance to look at the groceries I sent?
 spam,ALERT! You have won a free tv. Don't miss this one-time offer (Ref#9033)
-ham,"Tom, can we reschedule our lunch to tomorrow?"
+not_spam,"Tom, can we reschedule our lunch to tomorrow?"
 spam,Act Now! Verify your bank details to avoid account closure. Reply STOP to opt out or CLAIM to continue (Ref#2143)
-ham,"Chris, i'll call you after the interview to discuss the the file."
-ham,"Hey, are we still on for the project review this weekend?"
-ham,"Alex, just checking in, how's the report coming along?"
+not_spam,"Chris, i'll call you after the interview to discuss the the file."
+not_spam,"Hey, are we still on for the project review this weekend?"
+not_spam,"Alex, just checking in, how's the report coming along?"
 spam,FREE! You've been selected to receive a $2500 prize. Call now to redeem (Ref#6564)
-ham,Can we reschedule our dinner to this weekend?
-ham,"The practice has been moved to tonight, see you then."
+not_spam,Can we reschedule our dinner to this weekend?
+not_spam,"The practice has been moved to tonight, see you then."
 spam,WINNER! Verify your bank details to avoid account closure. Reply STOP to opt out or CLAIM to continue (Ref#8915)
-ham,"Alex, the the meeting has been moved to this weekend, see you then."
+not_spam,"Alex, the the meeting has been moved to this weekend, see you then."
 spam,"Important! You have 12 unread messages waiting, click to view. Tap here before it's too late (Ref#9955)"
-ham,Can you send me the documents before this evening?
-ham,Happy birthday! Hope you have a great in the morning.
+not_spam,Can you send me the documents before this evening?
+not_spam,Happy birthday! Hope you have a great in the morning.
 spam,Act Now! You have won a free iphone. Visit the link below to verify (Ref#5091)
 spam,"Final Notice! Earn $5000 a week working from home, no experience needed. Limited spots available, act fast (Ref#4130)"
 spam,"Important! You have won a free smartwatch. Limited spots available, act fast (Ref#1305)"
 spam,ALERT! Your loan of $500 has been pre-approved. Login now to secure your reward (Ref#2477)
-ham,"Jordan, let me know if tonight works for the the project review."
-ham,I'll call you after practice to discuss the notes.
-ham,"Sam, the the project review has been moved to tomorrow, see you then."
+not_spam,"Jordan, let me know if tonight works for the the project review."
+not_spam,I'll call you after practice to discuss the notes.
+not_spam,"Sam, the the project review has been moved to tomorrow, see you then."
 spam,"Reminder! Your package delivery failed, click to reschedule. Visit the link below to verify (Ref#3275)"
-ham,Let me know if next Monday works for the practice.
-ham,"Jordan, attached is the presentation for last month."
+not_spam,Let me know if next Monday works for the practice.
+not_spam,"Jordan, attached is the presentation for last month."
 spam,"Attention! Claim your free cruise vacation before it expires. Limited spots available, act fast (Ref#3721)"
 spam,Notice! You've been selected to receive a $1000 prize. Text YES to confirm (Ref#7862)
 spam,"Attention! Earn $10000 a week working from home, no experience needed. Text YES to confirm (Ref#2865)"
-ham,"Priya, let me know if in the morning works for the dinner."
+not_spam,"Priya, let me know if in the morning works for the dinner."
 spam,"Limited Time! Claim your free tv before it expires. Limited spots available, act fast (Ref#6529)"
-ham,"See you at dinner, don't forget to bring the report."
-ham,"Aiden, running a bit late for the project review, be there in 10 minutes."
+not_spam,"See you at dinner, don't forget to bring the report."
+not_spam,"Aiden, running a bit late for the project review, be there in 10 minutes."
 spam,Reminder! You've been selected to receive a $500 prize. Text YES to confirm (Ref#7783)
-ham,"Jordan, i'll call you after dinner to discuss the documents."
-ham,"Aiden, could you pick up report from the store?"
-ham,"Sorry for the delay, I'll have the presentation ready by next Monday."
-ham,"Alex, running a bit late for the call, be there in 10 minutes."
-ham,"Nisha, see you at the interview, don't forget to bring the milk."
-ham,Happy birthday! Hope you have a great this evening.
+not_spam,"Jordan, i'll call you after dinner to discuss the documents."
+not_spam,"Aiden, could you pick up report from the store?"
+not_spam,"Sorry for the delay, I'll have the presentation ready by next Monday."
+not_spam,"Alex, running a bit late for the call, be there in 10 minutes."
+not_spam,"Nisha, see you at the interview, don't forget to bring the milk."
+not_spam,Happy birthday! Hope you have a great this evening.
 spam,"Reminder! Earn $5000 a week working from home, no experience needed. Don't miss this one-time offer (Ref#6950)"
-ham,"Maria, thanks for the invoice earlier, really appreciate it."
-ham,"Aiden, can you send me the invoice before at 3pm?"
+not_spam,"Maria, thanks for the invoice earlier, really appreciate it."
+not_spam,"Aiden, can you send me the invoice before at 3pm?"
 spam,Attention! Claim your free smartwatch before it expires. Text YES to confirm (Ref#6718)
 spam,Congratulations! You qualify for a $10000 cash reward. Click here to claim now (Ref#3725)
-ham,"Jordan, just checking in, how's the notes coming along?"
+not_spam,"Jordan, just checking in, how's the notes coming along?"
 spam,Notice! Your refund of $1000 is ready for processing. Tap here before it's too late (Ref#2040)
-ham,"Tom, the the call has been moved to next Monday, see you then."
-ham,"Priya, the the call has been moved to tonight, see you then."
+not_spam,"Tom, the the call has been moved to next Monday, see you then."
+not_spam,"Priya, the the call has been moved to tonight, see you then."
 spam,Limited Time! Your refund of $5000 is ready for processing. Tap here before it's too late (Ref#7980)
-ham,Meeting notes from the call are attached.
+not_spam,Meeting notes from the call are attached.
 spam,Act Now! Your account will be suspended unless you verify now. Reply STOP to opt out or CLAIM to continue (Ref#5895)
-ham,"Sorry for the delay, I'll have the groceries ready by this weekend."
+not_spam,"Sorry for the delay, I'll have the groceries ready by this weekend."
 spam,Attention! Your loan of $1000 has been pre-approved. Don't miss this one-time offer (Ref#4674)
 spam,"Reminder! Earn $500 a week working from home, no experience needed. Login now to secure your reward (Ref#8500)"
-ham,"Sam, meeting notes from the project review are attached."
-ham,"Chris, i'll call you after lunch to discuss the report."
+not_spam,"Sam, meeting notes from the project review are attached."
+not_spam,"Chris, i'll call you after lunch to discuss the report."
 spam,"Important! Get 50% off all medications, no prescription needed. Tap here before it's too late (Ref#4919)"
-ham,"Sam, can you send me the invoice before this weekend?"
+not_spam,"Sam, can you send me the invoice before this weekend?"
 spam,URGENT! Your loan of $2500 has been pre-approved. Visit the link below to verify (Ref#5055)
 spam,Reminder! Claim your free tv before it expires. Visit the link below to verify (Ref#4376)
-ham,"Sam, loved catching up with you at the interview yesterday."
+not_spam,"Sam, loved catching up with you at the interview yesterday."
 spam,Notice! Your loan of $1000 has been pre-approved. Reply STOP to opt out or CLAIM to continue (Ref#8884)
-ham,"Sorry for the delay, I'll have the presentation ready by tonight."
-ham,"Alex, see you at dinner, don't forget to bring the milk."
-ham,"Sam, just checking in, how's the documents coming along?"
-ham,"Tom, let's catch up tonight, it's been a while."
+not_spam,"Sorry for the delay, I'll have the presentation ready by tonight."
+not_spam,"Alex, see you at dinner, don't forget to bring the milk."
+not_spam,"Sam, just checking in, how's the documents coming along?"
+not_spam,"Tom, let's catch up tonight, it's been a while."
 spam,"WINNER! Earn $900 a week working from home, no experience needed. Call now to redeem (Ref#2235)"
-ham,"Sam, could you pick up invoice from the store?"
+not_spam,"Sam, could you pick up invoice from the store?"
 spam,Reminder! You've been chosen for an exclusive investment opportunity. Call now to redeem (Ref#8672)
-ham,"Aiden, could you pick up documents from the store?"
-ham,"Nisha, great job on the the file today, well done."
+not_spam,"Aiden, could you pick up documents from the store?"
+not_spam,"Nisha, great job on the the file today, well done."
 spam,"Reminder! Your subscription payment failed, update your card now. Click here to claim now (Ref#4391)"
-ham,"Chris, i'll call you after the call to discuss the the file."
+not_spam,"Chris, i'll call you after the call to discuss the the file."
 spam,"Reminder! Your car warranty is about to expire, renew now. Reply STOP to opt out or CLAIM to continue (Ref#8438)"
-ham,"Running a bit late for dinner, be there in 10 minutes."
-ham,"The the interview has been moved to this weekend, see you then."
+not_spam,"Running a bit late for dinner, be there in 10 minutes."
+not_spam,"The the interview has been moved to this weekend, see you then."
 spam,"URGENT! You have 12 unread messages waiting, click to view. Login now to secure your reward (Ref#7652)"
 spam,"Final Notice! Your package delivery failed, click to reschedule. Reply STOP to opt out or CLAIM to continue (Ref#6707)"
 spam,"FREE! Get 80% off all medications, no prescription needed. Login now to secure your reward (Ref#4957)"
-ham,"Tom, don't forget to drop off the package on your way home."
-ham,I'll call you after the interview to discuss the milk.
-ham,"Jordan, the practice has been moved to this evening, see you then."
+not_spam,"Tom, don't forget to drop off the package on your way home."
+not_spam,I'll call you after the interview to discuss the milk.
+not_spam,"Jordan, the practice has been moved to this evening, see you then."
 spam,URGENT! Click here to activate your free trial. Click here to claim now (Ref#9444)
 spam,Important! Singles in your area want to chat with you tonight. Login now to secure your reward (Ref#8656)
 spam,"Reminder! Get 90% off all medications, no prescription needed. Login now to secure your reward (Ref#5397)"
@@ -1387,73 +1387,73 @@ spam,Reminder! You've been chosen for an exclusive investment opportunity. Don't
 spam,Act Now! Your loan of $5000 has been pre-approved. Tap here before it's too late (Ref#4868)
 spam,"Notice! You've unlocked a mystery gift, claim it today. Tap here before it's too late (Ref#6516)"
 spam,Act Now! You've been chosen for an exclusive investment opportunity. Don't miss this one-time offer (Ref#9037)
-ham,"Let's catch up this weekend, it's been a while."
+not_spam,"Let's catch up this weekend, it's been a while."
 spam,"Final Notice! Your refund of $900 is ready for processing. Limited spots available, act fast (Ref#9221)"
 spam,ALERT! Singles in your area want to chat with you tonight. Visit the link below to verify (Ref#8391)
-ham,"Nisha, the the meeting has been moved to this weekend, see you then."
-ham,"See you at the interview, don't forget to bring the report."
+not_spam,"Nisha, the the meeting has been moved to this weekend, see you then."
+not_spam,"See you at the interview, don't forget to bring the report."
 spam,Reminder! Your account will be suspended unless you verify now. Visit the link below to verify (Ref#4728)
 spam,"FREE! Get 50% off all medications, no prescription needed. Login now to secure your reward (Ref#8130)"
 spam,URGENT! Click here to activate your free trial. Don't miss this one-time offer (Ref#2669)
 spam,FREE! You've been chosen for an exclusive investment opportunity. Reply STOP to opt out or CLAIM to continue (Ref#4366)
 spam,ALERT! You qualify for a $900 cash reward. Login now to secure your reward (Ref#4640)
 spam,"Act Now! You qualify for a $5000 cash reward. Limited spots available, act fast (Ref#9365)"
-ham,"Alex, loved catching up with you at dinner yesterday."
-ham,"Nisha, can you send me the invoice before at 3pm?"
-ham,"Nisha, did you get a chance to look at the notes I sent?"
-ham,"Nisha, let's catch up this weekend, it's been a while."
+not_spam,"Alex, loved catching up with you at dinner yesterday."
+not_spam,"Nisha, can you send me the invoice before at 3pm?"
+not_spam,"Nisha, did you get a chance to look at the notes I sent?"
+not_spam,"Nisha, let's catch up this weekend, it's been a while."
 spam,Reminder! Verify your bank details to avoid account closure. Reply STOP to opt out or CLAIM to continue (Ref#1832)
 spam,WINNER! Claim your free tv before it expires. Don't miss this one-time offer (Ref#2007)
-ham,"Sam, let's catch up tomorrow, it's been a while."
+not_spam,"Sam, let's catch up tomorrow, it's been a while."
 spam,"Act Now! Your subscription payment failed, update your card now. Tap here before it's too late (Ref#7713)"
-ham,"Priya, can you send me the documents before next Monday?"
-ham,"Chris, can you send me the report before this weekend?"
+not_spam,"Priya, can you send me the documents before next Monday?"
+not_spam,"Chris, can you send me the report before this weekend?"
 spam,"Limited Time! Get 90% off all medications, no prescription needed. Login now to secure your reward (Ref#2350)"
-ham,"Lily, great job on the report today, well done."
-ham,"Lily, hey, are we still on for lunch tonight?"
-ham,"Jordan, the the interview has been moved to tonight, see you then."
+not_spam,"Lily, great job on the report today, well done."
+not_spam,"Lily, hey, are we still on for lunch tonight?"
+not_spam,"Jordan, the the interview has been moved to tonight, see you then."
 spam,Congratulations! Your refund of $900 is ready for processing. Text YES to confirm (Ref#5742)
 spam,Congratulations! Singles in your area want to chat with you tonight. Text YES to confirm (Ref#6861)
-ham,"Maria, can you send me the milk before at 3pm?"
-ham,"Hey, are we still on for dinner this weekend?"
-ham,"Chris, let's catch up this evening, it's been a while."
-ham,Can you send me the report before tonight?
-ham,Did you get a chance to look at the documents I sent?
+not_spam,"Maria, can you send me the milk before at 3pm?"
+not_spam,"Hey, are we still on for dinner this weekend?"
+not_spam,"Chris, let's catch up this evening, it's been a while."
+not_spam,Can you send me the report before tonight?
+not_spam,Did you get a chance to look at the documents I sent?
 spam,ALERT! Your refund of $900 is ready for processing. Visit the link below to verify (Ref#4047)
-ham,Did you get a chance to look at the milk I sent?
-ham,I'll call you after the project review to discuss the invoice.
-ham,"Aiden, don't forget to grab some coffee on your way home."
+not_spam,Did you get a chance to look at the milk I sent?
+not_spam,I'll call you after the project review to discuss the invoice.
+not_spam,"Aiden, don't forget to grab some coffee on your way home."
 spam,"Final Notice! You've unlocked a mystery gift, claim it today. Login now to secure your reward (Ref#7099)"
-ham,"Lily, thanks for the notes earlier, really appreciate it."
-ham,"Nisha, the lunch has been moved to tomorrow, see you then."
+not_spam,"Lily, thanks for the notes earlier, really appreciate it."
+not_spam,"Nisha, the lunch has been moved to tomorrow, see you then."
 spam,"Notice! You've unlocked a mystery gift, claim it today. Login now to secure your reward (Ref#7235)"
-ham,"See you at dinner, don't forget to bring the groceries."
-ham,Can you send me the the file before in the morning?
+not_spam,"See you at dinner, don't forget to bring the groceries."
+not_spam,Can you send me the the file before in the morning?
 spam,"Act Now! You qualify for a $2500 cash reward. Limited spots available, act fast (Ref#8714)"
-ham,"Chris, could you pick up milk from the store?"
-ham,I'll call you after the call to discuss the groceries.
+not_spam,"Chris, could you pick up milk from the store?"
+not_spam,I'll call you after the call to discuss the groceries.
 spam,"Limited Time! Earn $10000 a week working from home, no experience needed. Limited spots available, act fast (Ref#1749)"
 spam,ALERT! You have won a free cruise vacation. Visit the link below to verify (Ref#2291)
 spam,URGENT! Your loan of $500 has been pre-approved. Call now to redeem (Ref#6600)
-ham,"See you at the call, don't forget to bring the the file."
-ham,"Sorry for the delay, I'll have the invoice ready by next Monday."
-ham,"Chris, did you get a chance to look at the report I sent?"
+not_spam,"See you at the call, don't forget to bring the the file."
+not_spam,"Sorry for the delay, I'll have the invoice ready by next Monday."
+not_spam,"Chris, did you get a chance to look at the report I sent?"
 spam,Reminder! You've been selected to receive a $5000 prize. Login now to secure your reward (Ref#3051)
 spam,"WINNER! Earn $1000 a week working from home, no experience needed. Visit the link below to verify (Ref#3483)"
-ham,"Sam, let me know if in the morning works for the dinner."
+not_spam,"Sam, let me know if in the morning works for the dinner."
 spam,Attention! Claim your free tv before it expires. Click here to claim now (Ref#8786)
-ham,"Tom, sorry for the delay, I'll have the documents ready by tonight."
+not_spam,"Tom, sorry for the delay, I'll have the documents ready by tonight."
 spam,ALERT! You've been chosen for an exclusive investment opportunity. Reply STOP to opt out or CLAIM to continue (Ref#5524)
-ham,"Jordan, just checking in, how's the groceries coming along?"
-ham,"Aiden, did you get a chance to look at the groceries I sent?"
-ham,Let me know if in the morning works for the the call.
-ham,"Lily, i'll call you after practice to discuss the presentation."
-ham,"Sam, attached is the milk for last month."
+not_spam,"Jordan, just checking in, how's the groceries coming along?"
+not_spam,"Aiden, did you get a chance to look at the groceries I sent?"
+not_spam,Let me know if in the morning works for the the call.
+not_spam,"Lily, i'll call you after practice to discuss the presentation."
+not_spam,"Sam, attached is the milk for last month."
 spam,"Act Now! You've unlocked a mystery gift, claim it today. Reply STOP to opt out or CLAIM to continue (Ref#7179)"
-ham,"Just checking in, how's the invoice coming along?"
+not_spam,"Just checking in, how's the invoice coming along?"
 spam,"Important! Your package delivery failed, click to reschedule. Click here to claim now (Ref#6642)"
 spam,"Congratulations! You qualify for a $500 cash reward. Limited spots available, act fast (Ref#5558)"
-ham,"Let's catch up in the morning, it's been a while."
+not_spam,"Let's catch up in the morning, it's been a while."
 spam,"Attention! Your car warranty is about to expire, renew now. Click here to claim now (Ref#7718)"
 spam,Notice! You qualify for a $500 cash reward. Click here to claim now (Ref#3138)
 spam,"Limited Time! Your subscription payment failed, update your card now. Limited spots available, act fast (Ref#5661)"
@@ -1461,41 +1461,41 @@ spam,"WINNER! Earn $10000 a week working from home, no experience needed. Reply 
 spam,"Final Notice! Your car warranty is about to expire, renew now. Call now to redeem (Ref#5846)"
 spam,"Final Notice! You've unlocked a mystery gift, claim it today. Limited spots available, act fast (Ref#2706)"
 spam,Congratulations! You've been selected to receive a $2500 prize. Login now to secure your reward (Ref#4485)
-ham,Let me know if this weekend works for the practice.
-ham,"Tom, loved catching up with you at lunch yesterday."
-ham,Can you send me the documents before at 3pm?
-ham,"Lily, attached is the notes for last month."
+not_spam,Let me know if this weekend works for the practice.
+not_spam,"Tom, loved catching up with you at lunch yesterday."
+not_spam,Can you send me the documents before at 3pm?
+not_spam,"Lily, attached is the notes for last month."
 spam,Act Now! Verify your bank details to avoid account closure. Don't miss this one-time offer (Ref#6051)
 spam,Limited Time! Your account will be suspended unless you verify now. Call now to redeem (Ref#1421)
 spam,FREE! Your loan of $500 has been pre-approved. Don't miss this one-time offer (Ref#2029)
 spam,Final Notice! You've been chosen for an exclusive investment opportunity. Click here to claim now (Ref#1752)
 spam,"ALERT! Your car warranty is about to expire, renew now. Login now to secure your reward (Ref#2871)"
-ham,"The the call has been moved to this evening, see you then."
+not_spam,"The the call has been moved to this evening, see you then."
 spam,WINNER! You've been chosen for an exclusive investment opportunity. Call now to redeem (Ref#3315)
 spam,"Final Notice! You have 12 unread messages waiting, click to view. Login now to secure your reward (Ref#2607)"
-ham,"Lily, meeting notes from lunch are attached."
-ham,"Priya, did you get a chance to look at the documents I sent?"
-ham,"Lily, can we reschedule our lunch to next Monday?"
-ham,"Jordan, let's catch up at 3pm, it's been a while."
+not_spam,"Lily, meeting notes from lunch are attached."
+not_spam,"Priya, did you get a chance to look at the documents I sent?"
+not_spam,"Lily, can we reschedule our lunch to next Monday?"
+not_spam,"Jordan, let's catch up at 3pm, it's been a while."
 spam,"ALERT! Earn $2500 a week working from home, no experience needed. Reply STOP to opt out or CLAIM to continue (Ref#5250)"
 spam,"Final Notice! You qualify for a $1000 cash reward. Limited spots available, act fast (Ref#9064)"
 spam,Limited Time! You have won a free voucher. Login now to secure your reward (Ref#3492)
 spam,Important! You've been chosen for an exclusive investment opportunity. Tap here before it's too late (Ref#7408)
 spam,Important! Your loan of $500 has been pre-approved. Call now to redeem (Ref#2578)
-ham,"Chris, running a bit late for the meeting, be there in 10 minutes."
-ham,"Maria, can we reschedule our the meeting to this weekend?"
-ham,"Maria, sorry for the delay, I'll have the report ready by at 3pm."
-ham,Can we reschedule our lunch to in the morning?
-ham,"Great job on the groceries today, well done."
+not_spam,"Chris, running a bit late for the meeting, be there in 10 minutes."
+not_spam,"Maria, can we reschedule our the meeting to this weekend?"
+not_spam,"Maria, sorry for the delay, I'll have the report ready by at 3pm."
+not_spam,Can we reschedule our lunch to in the morning?
+not_spam,"Great job on the groceries today, well done."
 spam,FREE! Singles in your area want to chat with you tonight. Click here to claim now (Ref#9052)
-ham,"See you at the meeting, don't forget to bring the groceries."
+not_spam,"See you at the meeting, don't forget to bring the groceries."
 spam,Important! Verify your bank details to avoid account closure. Text YES to confirm (Ref#3209)
-ham,"Maria, did you get a chance to look at the presentation I sent?"
-ham,"Chris, the the meeting has been moved to tomorrow, see you then."
+not_spam,"Maria, did you get a chance to look at the presentation I sent?"
+not_spam,"Chris, the the meeting has been moved to tomorrow, see you then."
 spam,"Attention! You have 7 unread messages waiting, click to view. Limited spots available, act fast (Ref#8081)"
 spam,URGENT! Your loan of $5000 has been pre-approved. Call now to redeem (Ref#1914)
-ham,"Lily, attached is the presentation for last month."
+not_spam,"Lily, attached is the presentation for last month."
 spam,FREE! Your refund of $500 is ready for processing. Tap here before it's too late (Ref#7737)
-ham,"Jordan, running a bit late for the project review, be there in 10 minutes."
+not_spam,"Jordan, running a bit late for the project review, be there in 10 minutes."
 spam,"ALERT! Your package delivery failed, click to reschedule. Don't miss this one-time offer (Ref#1735)"
-ham,Meeting notes from lunch are attached.
+not_spam,Meeting notes from lunch are attached.
