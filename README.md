@@ -28,6 +28,7 @@ where you can pass any text and know whether it is spam or not.
 ### Proof of Work
 
 When running the test of model from a test dataset containing **1500** data, I managed to achieve 99.07% accuracy from a test_dataset.
+![Training/Test Results](https://raw.githubusercontent.com/imrishabk/spam-detector/refs/heads/master/assets/training_test.png)
 
 ### Limitations
 
