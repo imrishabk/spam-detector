@@ -27,7 +27,7 @@ where you can pass any text and know whether it is spam or not.
 
 ### Proof of Work
 
-When training the model, I managed to achieve 99.07% accuracy from a test_dataset.
+When running the test of model from a test dataset containing **1500** data, I managed to achieve 99.07% accuracy from a test_dataset.
 
 ### Limitations
 
