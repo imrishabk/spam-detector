@@ -178,7 +178,6 @@ def main():
     if not os.path.exists("./models.pkl"):
         print(f"No model was found!\nTrainig the model from {args.csv}\n\n")
         create_model(args)
-        return
 
     run_input()
 
